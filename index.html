@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16212f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Выездной детейлинг в Москве и МО — реставрация ЛКП и кожи | Xterity Studio</title>
+<meta name="description" content="Выездной детейлинг в Москве и МО: убираем сколы, царапины и потёртости кожи у Вас на парковке без перекраса. Оценка по фото за 30 минут.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@500&family=Manrope:wght@400;600&family=Unbounded:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1C293A; --navy-2:#16212f; --navy-3:#233347;
+  --steel:#496578; --grey:#DEE2E1; --grey-2:#EEF0EF; --paper:#F4F6F5;
+  --lime:#B5D165; --lime-d:#9fbb4f;
+  --ink:#1C293A; --muted:#5c6b78; --line:rgba(28,41,58,.12); --line-d:rgba(222,226,225,.12);
+  --f-head:'Onest',system-ui,sans-serif; --f-body:'Manrope',system-ui,sans-serif; --f-acc:'Unbounded',system-ui,sans-serif;
+  --app:520px; --hdr:56px; --tab:64px;
+  --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px);
+  --ease:cubic-bezier(.2,.8,.2,1); --spring:cubic-bezier(.3,1.4,.5,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hdr) + var(--sat) + 8px);background:var(--navy-2);-webkit-text-size-adjust:100%}
+body{max-width:var(--app);margin:0 auto;min-height:100svh;background:var(--paper);color:var(--ink);font:15px/1.5 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden;-webkit-tap-highlight-color:transparent;padding-bottom:calc(var(--tab) + var(--sab))}
+body.lock{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+input,select,textarea{font:inherit}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit;text-align:inherit}
+svg{flex:none}
+:focus-visible{outline:2px solid var(--lime);outline-offset:2px;border-radius:8px}
+.tap{transition:transform .18s var(--ease),background-color .25s,color .25s,border-color .25s}
+.tap:active{transform:scale(.96)}
+
+/* type */
+.eyebrow{font-family:var(--f-acc);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--steel);display:block;margin-bottom:8px}
+.dark .eyebrow{color:var(--lime)}
+h1,h2{font-family:var(--f-head);font-weight:500;letter-spacing:-.02em;line-height:1.05;text-transform:uppercase}
+h2{font-size:26px}
+h3{font-family:var(--f-head);font-weight:500;font-size:16px;line-height:1.25;letter-spacing:-.01em}
+.muted{color:var(--muted)}
+.dark{background:var(--navy);color:var(--grey)}
+.dark .muted{color:rgba(222,226,225,.62)}
+.hl{color:var(--lime)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 22px;border-radius:999px;font-family:var(--f-acc);font-size:11px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.btn svg{width:16px;height:16px}
+.btn-lime{background:var(--lime);color:var(--navy)}
+.btn-ghost{border:1px solid rgba(222,226,225,.3);color:var(--grey);background:rgba(22,33,47,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn-navy{background:var(--navy);color:var(--grey)}
+.btn-block{width:100%}
+@media (hover:hover){.btn-lime:hover{background:#c4de76}.btn-navy:hover{background:var(--navy-3)}}
+
+/* app bar */
+.hdr,.tabbar{position:fixed;left:50%;transform:translateX(-50%);width:100%;max-width:var(--app);z-index:50}
+.hdr{top:0;padding-top:var(--sat);transition:background .35s,border-color .35s;border-bottom:1px solid transparent}
+.hdr.solid{background:rgba(22,33,47,.9);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-color:var(--line-d)}
+.hdr-in{height:var(--hdr);display:flex;align-items:center;gap:8px;padding:0 12px 0 16px}
+.logo{color:var(--grey);display:flex;margin-right:auto}
+.logo svg{height:30px;width:auto}
+.icon-btn{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--grey);border:1px solid var(--line-d);background:rgba(22,33,47,.35)}
+.icon-btn svg{width:18px;height:18px}
+.icon-btn.lime{background:var(--lime);color:var(--navy);border-color:transparent}
+
+/* tab bar */
+.tabbar{bottom:0;padding:6px 6px calc(6px + var(--sab));background:rgba(22,33,47,.94);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-top:1px solid var(--line-d);display:grid;grid-template-columns:repeat(5,1fr);align-items:end}
+.tab{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;height:52px;justify-content:center;font-size:10px;font-weight:600;letter-spacing:.01em;color:rgba(222,226,225,.5);transition:color .25s}
+.tab svg{width:22px;height:22px;transition:transform .35s var(--spring)}
+.tab.on{color:var(--lime)}
+.tab.on svg{transform:translateY(-1px) scale(1.08)}
+.tab::after{content:"";position:absolute;top:1px;width:4px;height:4px;border-radius:50%;background:var(--lime);opacity:0;transform:scale(0);transition:.3s var(--spring)}
+.tab.on::after{opacity:1;transform:none}
+.tab-main{color:var(--grey)}
+.tab-main i{width:52px;height:52px;margin-top:-22px;border-radius:50%;background:var(--lime);color:var(--navy);display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(181,209,101,.7),0 0 0 5px var(--navy-2);transition:transform .2s var(--ease)}
+.tab-main:active i{transform:scale(.92)}
+.tab-main::after{display:none}
+.tab-main i svg{width:24px;height:24px}
+
+/* hero */
+.hero{position:relative;min-height:min(86svh,760px);display:flex;flex-direction:column;justify-content:flex-end;padding:calc(var(--hdr) + var(--sat) + 20px) 16px 20px;color:var(--grey);background:var(--navy-2);overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+/* polishable hood behind the hero: the pointer wipes scratches off the top canvas */
+.hero{touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.hood-layer{position:absolute;inset:0;display:block}
+.hood-pad{position:absolute;top:0;left:0;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;border:2px solid rgba(222,226,225,.85);background:radial-gradient(circle,rgba(181,209,101,.4) 0 18%,transparent 19%);box-shadow:0 6px 20px rgba(0,0,0,.35);pointer-events:none;opacity:0;transform:translate(var(--x,-200px),var(--y,-200px));transition:opacity .25s}
+.hood-pad.is-visible{opacity:1}
+.hood-pad::before{content:"";position:absolute;inset:6px;border-radius:50%;border:2px dashed rgba(222,226,225,.6)}
+.hood-pad.is-polishing::before{animation:padSpin .5s linear infinite}
+@keyframes padSpin{to{transform:rotate(360deg)}}
+.hood-hint{position:absolute;left:50%;top:calc(var(--hdr) + var(--sat) + 12px);transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:999px;background:rgba(22,33,47,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--grey);font-size:12.5px;white-space:nowrap;pointer-events:none;transition:opacity .4s,color .3s}
+.hood-hint svg{width:16px;height:16px;color:var(--lime)}
+.hood-hint b{font-weight:600}
+.hood-hint.is-done{color:var(--lime)}
+.hood-hint.is-faded{opacity:.0}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(22,33,47,.35) 0%,rgba(22,33,47,0) 18%,rgba(22,33,47,0) 46%,rgba(22,33,47,.86) 70%,var(--navy-2) 100%)}
+.hero-ptn{position:absolute;inset:0;z-index:-1;opacity:.07;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse at 80% 20%,#000,transparent 60%);mask-image:radial-gradient(ellipse at 80% 20%,#000,transparent 60%)}
+.hero h1{font-size:clamp(30px,8.6vw,42px);margin:4px 0 12px;max-width:12ch}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{color:rgba(222,226,225,.78);max-width:34ch}
+.hero-cta{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:20px}
+
+
+/* sections */
+.sec{padding:36px 16px}
+.sec-h{margin-bottom:18px}
+.sec-h p{margin-top:8px;font-size:14px}
+
+/* why */
+.adv{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.adv-i{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}
+.adv-ic{width:36px;height:36px;border-radius:11px;background:var(--navy);color:var(--lime);display:grid;place-items:center;margin-bottom:12px}
+.adv-ic svg{width:19px;height:19px}
+.adv-i h3{font-size:14.5px}
+.adv-i p{font-size:12.5px;line-height:1.4;color:var(--muted);margin-top:4px}
+.master{margin-top:8px;display:flex;gap:14px;align-items:center;padding:14px;border-radius:16px;background:var(--navy);color:var(--grey);position:relative;overflow:hidden}
+.master .ptn{position:absolute;right:-30px;top:-30px;width:140px;height:140px;opacity:.07}
+.master i{width:46px;height:46px;border-radius:50%;background:var(--lime);color:var(--navy);display:grid;place-items:center;flex:none}
+.master i svg{width:24px}
+.master p{font-size:13.5px;line-height:1.4;color:rgba(222,226,225,.8)}
+.master b{display:block;color:var(--grey);font-weight:600;font-size:14px;margin-bottom:2px}
+
+/* services */
+.sub{margin-top:10px;border-radius:18px;padding:18px;background:linear-gradient(115deg,#DEE2E1 0%,#b9c3c6 50%,#496578 100%);color:var(--navy);display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;position:relative;overflow:hidden}
+.sub .ptn{position:absolute;right:-20px;top:-30px;width:180px;height:180px;opacity:.08}
+.sub span{font-family:var(--f-acc);font-size:9px;letter-spacing:.14em;text-transform:uppercase;background:var(--navy);color:var(--lime);padding:5px 9px;border-radius:999px;display:inline-block;margin-bottom:8px}
+.sub p{font-size:12.5px;line-height:1.4;color:rgba(28,41,58,.75);margin-top:4px}
+.sub .icon-btn{width:46px;height:46px;background:var(--navy);color:var(--lime);border:0;position:relative}
+
+/* before / after */
+.works{background:var(--grey)}
+/* price list */
+.price{margin-top:4px}
+.kls-hint{margin:-2px 0 12px;font-size:13px;color:rgba(222,226,225,.6);text-align:center}
+.kls{position:sticky;top:calc(var(--hdr) + var(--sat) + 6px);z-index:5;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;border-radius:16px;background:rgba(22,33,47,.92);border:1px solid var(--line-d);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);margin-bottom:10px}
+.kls button{min-height:52px;border-radius:12px;text-align:center;font-family:var(--f-head);font-weight:500;font-size:15px;color:var(--grey);line-height:1.15;padding:6px 4px}
+.kls button small{display:block;font-family:var(--f-body);font-size:11px;font-weight:600;color:rgba(222,226,225,.55);margin-top:2px}
+.kls button[aria-pressed="true"]{background:var(--lime);color:var(--navy)}
+.kls button[aria-pressed="true"] small{color:rgba(28,41,58,.7)}
+.pc{border-radius:18px;background:var(--navy-3);border:1px solid var(--line-d);overflow:hidden}
+.pc + .pc{margin-top:8px}
+.pc summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:60px;padding:12px 14px 12px 16px;cursor:pointer}
+.pc summary::-webkit-details-marker{display:none}
+.pc summary h4{flex:1;font-family:var(--f-head);font-weight:500;font-size:16px;line-height:1.25;color:#fff}
+.pc summary h4 small{display:block;font-family:var(--f-body);font-weight:400;font-size:13px;color:rgba(222,226,225,.55);margin-top:2px}
+.pc summary .from{font-family:var(--f-head);font-size:15px;font-weight:500;color:var(--lime);white-space:nowrap}
+.pc summary .pl{flex:none;width:28px;height:28px;border-radius:50%;background:rgba(222,226,225,.08);position:relative;transition:.3s var(--ease)}
+.pc summary .pl::before,.pc summary .pl::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:var(--grey);transform:translate(-50%,-50%);transition:.3s var(--ease)}
+.pc summary .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
+.pc[open] summary .pl{background:var(--lime)}
+.pc[open] summary .pl::before{background:var(--navy)}
+.pc[open] summary .pl::after{transform:translate(-50%,-50%) rotate(0);background:var(--navy)}
+.pl-list{list-style:none;padding:0 16px 6px}
+.pl-list li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 0;border-top:1px solid var(--line-d)}
+.pl-list li>span{font-size:15px;line-height:1.35;color:var(--grey)}
+.pl-list li>span small{display:block;font-size:13px;color:rgba(222,226,225,.55);margin-top:2px}
+.pl-list li>b{flex:none;font-family:var(--f-head);font-weight:500;font-size:15px;color:#fff;white-space:nowrap;text-align:right}
+.pc i{font-style:normal}
+.pl-sub{padding:14px 16px 2px;font-family:var(--f-acc);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.pl-note{margin:0 16px 16px;padding:12px 14px;border-radius:12px;background:rgba(181,209,101,.12);color:var(--grey);font-size:14px;line-height:1.45}
+.pl-note b{color:var(--lime);font-weight:600}
+.price[data-k="1"] .k2,.price[data-k="1"] .k3,.price[data-k="2"] .k1,.price[data-k="2"] .k3,.price[data-k="3"] .k1,.price[data-k="3"] .k2{display:none}
+.pkg{margin-top:22px}
+.pkg>h3{font-family:var(--f-head);font-weight:500;font-size:22px;line-height:1.15;color:#fff;margin-bottom:12px}
+.pk{border-radius:18px;padding:18px 16px 16px;position:relative;overflow:hidden}
+.pk + .pk{margin-top:10px}
+.pk.light{background:linear-gradient(115deg,#DEE2E1 0%,#b9c3c6 55%,#8aa0ad 100%);color:var(--navy)}
+.pk.line{border:1px solid rgba(181,209,101,.45);background:rgba(181,209,101,.06)}
+.pk .ptn{position:absolute;right:-20px;top:-30px;width:180px;height:180px;opacity:.08}
+.pk span.tag{font-family:var(--f-acc);font-size:9px;letter-spacing:.14em;text-transform:uppercase;background:var(--navy);color:var(--lime);padding:5px 9px;border-radius:999px;display:inline-block;margin-bottom:10px;position:relative}
+.pk.line span.tag{background:var(--lime);color:var(--navy)}
+.pk h4{font-family:var(--f-head);font-weight:500;font-size:19px;line-height:1.2;position:relative}
+.pk>p{font-size:14px;line-height:1.45;margin-top:6px;opacity:.85;position:relative}
+.pk ol,.pk ul{position:relative;margin:12px 0 14px;padding-left:20px;font-size:15px;line-height:1.4}
+.pk li+li{margin-top:6px}
+.pk .btn{width:100%;position:relative}
+
+/* горизонтальные ленты: в границах контента, с подсказкой прокрутки */
+.hs{position:relative}
+.hs>.chips,.hs>.strip{display:flex;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent)}
+.hs>.chips::-webkit-scrollbar,.hs>.strip::-webkit-scrollbar{display:none}
+.hs.mid>*:first-child{-webkit-mask-image:linear-gradient(90deg,transparent,#000 32px,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,transparent,#000 32px,#000 calc(100% - 48px),transparent)}
+.hs.end>*:first-child{-webkit-mask-image:linear-gradient(90deg,transparent,#000 32px);mask-image:linear-gradient(90deg,transparent,#000 32px)}
+.hs.start.end>*:first-child{-webkit-mask-image:none;mask-image:none}
+.hs-btn{position:absolute;right:0;top:50%;width:36px;height:36px;margin-top:-18px;border-radius:50%;background:var(--navy);color:var(--lime);display:grid;place-items:center;box-shadow:0 6px 16px rgba(28,41,58,.25);transition:opacity .25s,transform .25s var(--ease)}
+.hs.seen .hs-btn{animation:hsNudge 1.2s var(--ease) 3}
+.hs-btn svg{width:16px;height:16px}
+.hs.end .hs-btn{opacity:0;transform:scale(.6);pointer-events:none}
+@keyframes hsNudge{0%,100%{translate:0}50%{translate:4px}}
+.chips{gap:8px;margin-bottom:14px;scroll-snap-type:x proximity}
+.chip{flex:none;height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(28,41,58,.18);font-size:14.5px;font-weight:600;scroll-snap-align:start;background:transparent}
+.chip.on{background:var(--navy);color:var(--grey);border-color:var(--navy)}
+.ba{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:var(--navy);touch-action:pan-y;user-select:none;-webkit-user-select:none;--p:50%;cursor:ew-resize}
+.ba img,.ba .bf{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .bf{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba.swap img{animation:fadeIn .5s var(--ease)}
+@keyframes fadeIn{from{opacity:0;transform:scale(1.04)}}
+.ba .line{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:var(--grey);box-shadow:0 0 12px rgba(0,0,0,.4)}
+.ba .knob{position:absolute;top:50%;left:var(--p);width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--lime);color:var(--navy);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35);transition:transform .2s var(--ease)}
+.ba.drag .knob{transform:scale(1.12)}
+.ba .knob svg{width:22px;height:22px}
+.ba .lbl{position:absolute;top:12px;font-family:var(--f-acc);font-size:9px;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:rgba(22,33,47,.65);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--grey)}
+.ba .lbl.l{left:12px}.ba .lbl.r{right:12px;background:var(--lime);color:var(--navy)}
+.ba-cap{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:12px}
+.ba-cap b{font-family:var(--f-head);font-weight:500;font-size:16px;display:block}
+.ba-cap span{font-size:12.5px;color:var(--muted)}
+.strip{gap:8px;scroll-snap-type:x mandatory}
+.hs-strip{margin-top:18px}
+.strip::-webkit-scrollbar{display:none}
+.strip button{flex:none;width:132px;height:168px;border-radius:14px;overflow:hidden;position:relative;scroll-snap-align:start;background:var(--navy)}
+.strip img{width:100%;height:100%;object-fit:cover}
+.strip small{position:absolute;left:0;right:0;bottom:0;padding:24px 10px 8px;font-size:11.5px;font-weight:600;line-height:1.25;color:var(--grey);background:linear-gradient(0deg,rgba(22,33,47,.9),transparent);text-align:left}
+.note{font-size:12px;color:var(--muted);margin-top:12px}
+
+/* steps */
+.steps{position:relative;display:grid;gap:4px}
+.steps::before{content:"";position:absolute;left:19px;top:20px;bottom:20px;width:1px;background:var(--line)}
+.step{display:grid;grid-template-columns:40px 1fr;gap:14px;padding:8px 0;position:relative}
+.step .n{width:40px;height:40px;border-radius:50%;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;font-family:var(--f-acc);font-size:11px;color:var(--steel);transition:.5s var(--ease)}
+.step.in .n{background:var(--navy);border-color:var(--navy);color:var(--lime)}
+.step h3{padding-top:9px}
+.step p{font-size:13.5px;color:var(--muted);margin-top:3px;line-height:1.45}
+
+/* faq */
+.faq{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.qa + .qa{border-top:1px solid var(--line)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px;font-family:var(--f-head);font-weight:500;font-size:15px;line-height:1.3}
+.qa .pl{flex:none;width:28px;height:28px;border-radius:50%;background:var(--grey-2);position:relative;transition:.35s var(--ease)}
+.qa .pl::before,.qa .pl::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:var(--navy);transform:translate(-50%,-50%);transition:.35s var(--ease)}
+.qa .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
+.qa.on .pl{background:var(--lime)}
+.qa.on .pl::after{transform:translate(-50%,-50%) rotate(0)}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
+.qa.on .ans{grid-template-rows:1fr}
+.qa .ans>div{overflow:hidden}
+.qa .ans p{padding:0 16px 16px;font-size:14px;color:var(--muted)}
+
+/* contacts */
+.contacts{position:relative;overflow:hidden}
+.contacts .ptn{position:absolute;inset:0;opacity:.05;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%);mask-image:linear-gradient(180deg,#000,transparent 70%)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:relative}
+.cbtn{display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:16px;background:var(--navy-3);border:1px solid var(--line-d)}
+.cbtn i{width:38px;height:38px;border-radius:50%;background:rgba(181,209,101,.12);color:var(--lime);display:grid;place-items:center}
+.cbtn i svg{width:18px;height:18px}
+.cbtn b{font-size:14px;font-weight:600}
+.cbtn span{font-size:12px;color:rgba(222,226,225,.55);margin-top:-8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cbtn.main{grid-column:span 2;flex-direction:row;align-items:center;background:var(--lime);color:var(--navy);border:0}
+.cbtn.main i{background:var(--navy);color:var(--lime)}
+.cbtn.main span{color:rgba(28,41,58,.65);margin:0}
+.ftr{padding:24px 16px 20px;background:var(--navy-2);color:rgba(222,226,225,.45);font-size:12px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center}
+.ftr .logo svg{height:26px}
+.ftr nav{display:flex;gap:14px;width:100%;justify-content:space-between}
+.ftr a:hover{color:var(--grey)}
+
+/* sheet */
+.scrim{position:fixed;inset:0;z-index:60;background:rgba(14,21,31,.62);opacity:0;pointer-events:none;transition:opacity .35s}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:50%;bottom:0;z-index:61;width:100%;max-width:var(--app);max-height:92svh;overflow-y:auto;overscroll-behavior:contain;background:var(--paper);border-radius:24px 24px 0 0;padding:0 16px calc(18px + var(--sab));transform:translate(-50%,105%);transition:transform .45s var(--ease);box-shadow:0 -20px 60px rgba(0,0,0,.35)}
+.sheet.on{transform:translate(-50%,0)}
+.sheet.dragging{transition:none}
+.grab{position:sticky;top:0;padding:10px 0 8px;background:var(--paper);display:flex;justify-content:center;z-index:1;touch-action:none;cursor:grab}
+.grab::before{content:"";width:40px;height:4px;border-radius:4px;background:rgba(28,41,58,.2)}
+.sheet h3{font-size:22px;text-transform:uppercase;letter-spacing:-.02em}
+.sheet .sub-t{font-size:13.5px;color:var(--muted);margin:4px 0 16px}
+.fld{position:relative;margin-bottom:10px}
+.fld input,.fld textarea{width:100%;height:54px;border-radius:14px;border:1px solid var(--line);background:#fff;padding:20px 16px 6px;font:inherit;font-size:16px;color:var(--navy);outline:none;transition:border-color .25s,box-shadow .25s;appearance:none}
+.fld textarea{height:84px;resize:none;padding-top:24px}
+.fld label{position:absolute;left:16px;top:16px;font-size:15px;color:#8a96a0;pointer-events:none;transition:.2s var(--ease)}
+.fld input:focus,.fld textarea:focus{border-color:var(--navy);box-shadow:0 0 0 4px rgba(181,209,101,.35)}
+.fld input:focus+label,.fld input:not(:placeholder-shown)+label,.fld textarea:focus+label,.fld textarea:not(:placeholder-shown)+label{top:7px;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase}
+.fld.err input{border-color:#c9584b;animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.lbl-t{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:6px 0 8px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
+.pick label,.seg label{position:relative}
+/* фото к заявке */
+.ph{margin-bottom:10px}
+.ph-add{display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 14px;border-radius:14px;border:1.5px dashed rgba(28,41,58,.28);background:#fff;cursor:pointer;color:var(--navy)}
+.ph-add input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+.ph-add>svg{width:22px;height:22px;flex:none;color:var(--steel)}
+.ph-add b{font-size:15px;font-weight:600;display:block;line-height:1.25}
+.sheet .ph-add small{display:block;margin:2px 0 0;font-size:13px;color:#8a96a0;text-align:left}
+.ph-list{display:flex;flex-wrap:wrap;gap:6px}
+.ph-list:not(:empty){margin-top:8px}
+.ph-list button{position:relative;width:56px;height:56px;border-radius:12px;overflow:hidden;background:var(--grey-2)}
+.ph-list img{width:100%;height:100%;object-fit:cover}
+.ph-list button::after{content:"×";position:absolute;top:2px;right:2px;width:20px;height:20px;border-radius:50%;background:rgba(22,33,47,.8);color:#fff;font-size:15px;line-height:19px;text-align:center}
+.form-err{display:none;margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(201,88,75,.1);color:#a3443a;font-size:14px;line-height:1.4;text-align:center}
+.form-err.on{display:block}
+.form-err a{font-weight:600;white-space:nowrap}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.pick input,.seg input{position:absolute;opacity:0;pointer-events:none}
+.pick span,.seg span{display:grid;place-items:center;height:40px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:13.5px;font-weight:600;cursor:pointer;transition:.2s}
+.pick input:checked+span,.seg input:checked+span{background:var(--navy);color:var(--lime);border-color:var(--navy)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:16px}
+.pick span{height:48px;font-size:14.5px}
+.sheet small{display:block;margin-top:10px;font-size:11.5px;color:#8a96a0;line-height:1.45;text-align:center}
+.sheet small a{text-decoration:underline}
+.ok{display:none;text-align:center;padding:30px 6px 10px}
+.ok .ic{width:72px;height:72px;border-radius:50%;background:var(--lime);display:grid;place-items:center;margin:0 auto 18px;color:var(--navy);animation:pop .5s var(--spring)}
+@keyframes pop{from{transform:scale(0)}}
+.ok .ic svg{width:32px}
+.ok p{color:var(--muted);margin:8px 0 20px}
+.form.sent .ok{display:block}.form.sent .fields{display:none}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:70;background:rgba(14,21,31,.96);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(56px + var(--sat)) 12px calc(70px + var(--sab));opacity:0;pointer-events:none;transition:opacity .3s}
+.lb.on{opacity:1;pointer-events:auto}
+.lb img{max-width:100%;max-height:100%;border-radius:14px;object-fit:contain;transition:transform .35s var(--ease)}
+.lb .x{position:absolute;top:calc(10px + var(--sat));right:12px}
+.lb-cap{position:absolute;left:16px;right:16px;bottom:calc(22px + var(--sab));text-align:center;color:var(--grey);font-size:13.5px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.06s}.d2{transition-delay:.12s}.d3{transition-delay:.18s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media (min-width:560px){body{box-shadow:0 0 0 1px var(--line-d),0 40px 100px rgba(0,0,0,.45)}}
+@media (max-width:360px){.hero-cta .btn{padding:0 16px;letter-spacing:.06em}.hero-cta .btn svg{display:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="125.73 51.08 55.63 17.36" fill="currentColor"><path d="M 152.75 56.47 C 152.68 56.53 152.55 56.63 152.39 56.76 C 152.06 57 151.83 57.23 151.71 57.44 C 151.29 58.24 151.08 59.16 151.08 60.18 C 151.08 61.21 151.24 62.05 151.55 62.69 C 151.55 62.71 151.52 62.73 151.45 62.73 C 151.05 62.73 150.7 62.57 150.4 62.25 C 149.87 61.66 149.61 60.88 149.61 59.91 C 149.61 59.56 149.69 59.13 149.86 58.63 C 149.87 58.59 149.87 58.57 149.87 58.55 C 149.87 58.53 149.86 58.52 149.85 58.52 C 149.84 58.52 149.81 58.54 149.77 58.59 C 149.73 58.59 149.68 58.61 149.63 58.67 C 149.63 58.65 149.5 58.74 149.25 58.93 C 148.99 59.13 148.66 59.38 148.25 59.68 C 147.85 59.98 147.43 60.29 146.98 60.59 C 146.54 60.9 146.09 61.16 145.66 61.38 C 145.21 61.59 144.89 61.7 144.69 61.7 C 144.48 61.7 144.25 61.62 143.98 61.46 C 143.72 61.29 143.59 61.18 143.59 61.13 C 143.59 61.06 143.65 60.98 143.77 60.89 C 145.14 60 145.9 59.45 146.05 59.23 C 146.12 59.18 146.17 59.16 146.21 59.16 C 146.24 59.16 146.26 59.17 146.26 59.2 C 146.26 59.29 146.14 59.45 145.91 59.67 C 145.68 59.9 145.43 60.11 145.17 60.29 C 145.12 60.34 145.1 60.37 145.1 60.39 C 145.1 60.41 145.11 60.43 145.13 60.43 C 145.15 60.43 145.18 60.41 145.23 60.39 C 147.5 58.99 148.96 58.05 149.63 57.56 C 149.91 57.43 150.07 57.26 150.12 57.04 C 150.16 56.88 150.27 56.58 150.46 56.14 C 150.64 55.7 150.82 55.3 151 54.95 C 151.52 53.98 152.07 53.19 152.65 52.57 C 152.74 52.5 152.79 52.45 152.79 52.42 C 152.79 52.39 152.77 52.38 152.75 52.38 C 152.5 52.38 151.99 52.54 151.23 52.84 C 150.46 53.15 149.64 53.58 148.75 54.12 C 147.85 54.68 147.23 55.22 146.86 55.75 C 146.79 55.81 146.73 55.84 146.7 55.84 C 146.66 55.84 146.64 55.82 146.64 55.78 C 146.64 55.46 146.83 55.05 147.23 54.57 C 147.63 54.08 148.13 53.6 148.73 53.14 C 149.33 52.68 150.04 52.29 150.85 51.96 C 151.66 51.63 152.43 51.46 153.16 51.46 C 153.53 51.46 153.81 51.6 153.98 51.88 C 154.05 51.98 154.08 52.1 154.08 52.22 C 154.08 52.35 153.97 52.58 153.75 52.91 C 152.99 54.06 152.54 54.91 152.38 55.47 C 152.36 55.52 152.35 55.55 152.35 55.59 C 152.35 55.63 152.36 55.64 152.38 55.64 C 152.39 55.64 152.43 55.62 152.49 55.58 C 155.45 53.42 157.14 52.09 157.58 51.6 C 157.64 51.51 157.7 51.46 157.76 51.46 C 157.82 51.46 157.87 51.48 157.91 51.5 C 158.1 51.69 158.2 51.81 158.2 51.86 C 158.2 51.92 158.16 51.98 158.09 52.05 C 156.04 53.8 154.26 55.27 152.75 56.47 "/><path d="M 158.67 54.31 L 159.35 54.3 C 160.23 54.3 160.87 54.43 161.27 54.67 C 161.46 54.73 161.56 54.82 161.56 54.91 C 161.56 54.98 161.48 55.03 161.3 55.06 C 161.13 55.09 160.53 55.15 159.5 55.27 C 158.48 55.38 157.78 55.44 157.39 55.46 C 157.23 55.47 156.84 55.76 156.23 56.34 C 155.62 56.91 155.04 57.55 154.49 58.24 C 153.94 58.93 153.66 59.42 153.66 59.69 C 153.66 59.74 153.69 59.77 153.73 59.8 C 153.78 59.84 153.83 59.85 153.9 59.85 C 153.96 59.85 154.07 59.82 154.21 59.77 C 155.9 58.78 157.54 57.69 159.12 56.51 C 159.21 56.57 159.25 56.65 159.25 56.74 C 159.25 56.82 159.2 56.91 159.11 57 C 159.02 57.08 158.89 57.2 158.72 57.36 C 158.55 57.52 158.23 57.81 157.75 58.23 C 157.28 58.64 156.84 59.02 156.42 59.35 C 155.3 60.25 154.52 60.78 154.08 60.92 C 153.92 60.96 153.73 60.98 153.51 60.98 C 153.29 60.98 153.09 60.88 152.91 60.65 C 152.73 60.43 152.64 60.13 152.64 59.75 C 152.64 59.36 152.89 58.81 153.38 58.09 C 153.87 57.38 154.54 56.64 155.4 55.88 C 155.48 55.82 155.52 55.77 155.52 55.71 C 155.52 55.66 155.42 55.63 155.24 55.63 L 154.4 55.66 C 153.22 55.66 152.61 55.52 152.57 55.26 C 152.3 55.21 152.16 55.12 152.16 55.02 C 152.16 54.98 152.18 54.96 152.21 54.96 C 152.25 54.96 152.28 54.95 152.31 54.95 C 152.33 54.94 152.38 54.93 152.44 54.93 C 152.5 54.92 152.99 54.85 153.91 54.71 C 154.83 54.58 155.88 54.47 157.05 54.38 L 157.97 53.15 C 158.02 53.05 158.21 53 158.53 53 C 158.85 53 159 53.06 159 53.2 C 159 53.24 158.97 53.32 158.9 53.43 L 158.57 53.9 C 158.52 54.04 158.5 54.15 158.49 54.22 C 158.49 54.28 158.55 54.31 158.67 54.31 "/><path d="M 160.86 56.45 C 160.62 56.45 160.23 56.68 159.68 57.16 C 159.13 57.63 158.86 57.92 158.86 58.03 C 158.86 58.05 158.87 58.05 158.9 58.05 C 159.09 58.05 159.48 57.84 160.07 57.4 C 160.64 56.97 160.94 56.67 160.94 56.51 C 160.94 56.46 160.91 56.45 160.86 56.45 M 158.02 60.7 C 157.34 60.7 157 60.29 157 59.45 C 157 58.93 157.22 58.37 157.68 57.78 C 158.14 57.19 158.68 56.71 159.3 56.33 C 159.92 55.95 160.47 55.77 160.95 55.77 C 161.16 55.77 161.36 55.85 161.54 56.02 C 161.72 56.19 161.82 56.35 161.82 56.51 C 161.82 56.8 161.61 57.13 161.19 57.5 C 160.77 57.87 160.34 58.17 159.88 58.39 C 159.42 58.62 159.12 58.73 158.97 58.73 C 158.82 58.73 158.71 58.67 158.64 58.54 C 158.61 58.51 158.56 58.5 158.5 58.5 C 158.44 58.5 158.34 58.61 158.2 58.85 C 158.05 59.08 157.98 59.27 157.98 59.42 C 157.98 59.57 158.04 59.66 158.14 59.69 C 158.82 59.69 159.55 59.5 160.34 59.1 C 161.13 58.71 162.22 58.01 163.61 57.02 C 163.71 56.95 163.86 56.84 164.06 56.7 C 164.26 56.55 164.38 56.47 164.41 56.45 C 164.49 56.5 164.53 56.58 164.53 56.67 C 164.53 56.76 164.49 56.84 164.41 56.91 C 163.97 57.36 163.39 57.85 162.69 58.4 C 161.98 58.95 161.17 59.47 160.26 59.96 C 159.34 60.46 158.6 60.7 158.02 60.7 "/><path d="M 162.19 57.98 C 162.68 57.64 163.19 57.27 163.72 56.88 C 163.43 56.69 163.25 56.5 163.17 56.31 C 163.15 56.25 163.13 56.2 163.13 56.18 C 163.13 56 163.19 55.88 163.31 55.82 C 163.42 55.77 163.61 55.74 163.87 55.74 C 163.96 55.74 164.25 55.86 164.73 56.1 C 165.21 56.34 165.52 56.46 165.64 56.46 C 165.77 56.46 165.95 56.42 166.18 56.34 C 166.41 56.27 166.6 56.23 166.73 56.23 C 166.88 56.23 166.97 56.26 167.04 56.32 C 167.26 56.62 167.37 56.79 167.37 56.86 C 167.37 56.92 167.34 56.97 167.28 57.01 C 167.22 57.05 167.04 57.18 166.73 57.39 C 166.43 57.6 166.13 57.82 165.84 58.04 C 165.54 58.27 165.27 58.51 165.01 58.79 C 164.75 59.06 164.62 59.29 164.62 59.45 C 164.62 59.48 164.65 59.49 164.69 59.49 C 165.17 59.49 166.79 58.52 169.54 56.58 C 169.6 56.58 169.63 56.63 169.63 56.74 C 169.63 56.86 169.28 57.23 168.58 57.89 C 167.88 58.54 167.09 59.18 166.2 59.8 C 165.32 60.43 164.68 60.75 164.28 60.75 C 163.66 60.75 163.35 60.43 163.35 59.81 C 163.35 59.48 163.46 59.15 163.69 58.84 C 163.91 58.52 164.39 58.09 165.12 57.56 C 164.97 57.56 164.76 57.52 164.5 57.45 C 164.25 57.38 164.08 57.28 164.01 57.18 C 163.78 57.38 163.38 57.72 162.81 58.2 C 162.68 58.3 162.51 58.35 162.3 58.35 C 162.08 58.35 161.98 58.32 161.98 58.25 C 161.98 58.18 162.05 58.09 162.19 57.98 "/><path d="M 171.89 53.88 C 171.98 53.88 172.04 53.89 172.07 53.93 C 172.19 54.08 172.26 54.2 172.26 54.29 C 172.26 54.39 172.23 54.46 172.18 54.53 C 172.12 54.6 172.06 54.68 171.98 54.76 C 171.91 54.84 171.76 54.96 171.53 55.11 C 171.3 55.25 171.08 55.32 170.87 55.32 C 170.71 55.3 170.63 55.2 170.63 55.03 C 170.63 54.77 170.79 54.51 171.11 54.25 C 171.43 54 171.69 53.88 171.89 53.88 M 168.7 59.12 C 168.63 59.25 168.59 59.36 168.59 59.45 C 168.59 59.55 168.65 59.6 168.75 59.6 C 168.82 59.6 168.92 59.57 169.07 59.52 C 170.73 58.65 172.36 57.62 173.95 56.45 C 174.03 56.5 174.07 56.58 174.07 56.67 C 174.07 56.76 174.02 56.84 173.93 56.92 C 173.84 57 173.72 57.12 173.55 57.27 C 173.39 57.42 173.08 57.69 172.61 58.08 C 172.15 58.47 171.72 58.83 171.32 59.15 C 170.28 59.99 169.5 60.49 169.01 60.64 C 168.85 60.68 168.67 60.71 168.49 60.71 C 167.8 60.71 167.46 60.34 167.46 59.61 C 167.46 59.33 167.62 58.92 167.93 58.39 C 168.24 57.87 168.56 57.4 168.89 57 C 169.21 56.59 169.43 56.37 169.54 56.32 C 169.7 56.23 169.87 56.18 170.06 56.18 C 170.25 56.18 170.42 56.21 170.59 56.29 C 170.64 56.31 170.67 56.35 170.67 56.39 C 170.67 56.43 170.63 56.5 170.54 56.59 C 170.46 56.68 170.33 56.82 170.16 57 C 169.98 57.19 169.73 57.51 169.39 57.97 C 169.04 58.43 168.82 58.81 168.7 59.12 "/><path d="M 177.33 54.31 L 178.01 54.3 C 178.89 54.3 179.53 54.43 179.93 54.67 C 180.12 54.73 180.22 54.82 180.22 54.91 C 180.22 54.98 180.13 55.03 179.96 55.06 C 179.79 55.09 179.19 55.15 178.16 55.27 C 177.14 55.38 176.43 55.44 176.05 55.46 C 175.88 55.47 175.49 55.76 174.89 56.34 C 174.28 56.91 173.7 57.55 173.15 58.24 C 172.6 58.93 172.32 59.42 172.32 59.69 C 172.32 59.74 172.34 59.77 172.39 59.8 C 172.43 59.84 172.49 59.85 172.55 59.85 C 172.62 59.85 172.73 59.82 172.87 59.77 C 174.55 58.78 176.19 57.69 177.78 56.51 C 177.86 56.57 177.9 56.65 177.9 56.74 C 177.9 56.82 177.86 56.91 177.77 57 C 177.68 57.08 177.55 57.2 177.38 57.36 C 177.2 57.52 176.88 57.81 176.41 58.23 C 175.94 58.64 175.5 59.02 175.08 59.35 C 173.96 60.25 173.18 60.78 172.73 60.92 C 172.57 60.96 172.39 60.98 172.17 60.98 C 171.95 60.98 171.75 60.88 171.57 60.65 C 171.39 60.43 171.3 60.13 171.3 59.75 C 171.3 59.36 171.54 58.81 172.04 58.09 C 172.53 57.38 173.2 56.64 174.05 55.88 C 174.13 55.82 174.17 55.77 174.17 55.71 C 174.17 55.66 174.08 55.63 173.89 55.63 L 173.05 55.66 C 171.88 55.66 171.27 55.52 171.23 55.26 C 170.95 55.21 170.82 55.12 170.82 55.02 C 170.82 54.98 170.84 54.96 170.87 54.96 C 170.91 54.96 170.94 54.95 170.96 54.95 C 170.99 54.94 171.04 54.93 171.1 54.93 C 171.16 54.92 171.65 54.85 172.57 54.71 C 173.49 54.58 174.53 54.47 175.7 54.38 L 176.62 53.15 C 176.68 53.05 176.86 53 177.18 53 C 177.5 53 177.66 53.06 177.66 53.2 C 177.66 53.24 177.62 53.32 177.55 53.43 L 177.22 53.9 C 177.18 54.04 177.15 54.15 177.14 54.22 C 177.14 54.28 177.2 54.31 177.33 54.31 "/><path d="M 172.31 64.85 C 172.62 64.75 173.04 64.45 173.56 63.93 C 174.09 63.42 174.53 62.94 174.91 62.49 L 175.46 61.8 C 175.52 61.73 175.54 61.68 175.54 61.66 C 175.54 61.64 175.53 61.64 175.5 61.64 C 175.22 61.64 174.82 61.86 174.29 62.29 C 173.76 62.73 173.29 63.2 172.88 63.71 C 172.46 64.23 172.25 64.59 172.25 64.81 C 172.25 64.83 172.27 64.85 172.31 64.85 M 180.43 56.16 C 180.85 56.21 181.06 56.3 181.06 56.45 C 181.06 56.5 181.02 56.58 180.95 56.66 C 179.7 58.05 178.26 59.83 176.64 61.98 C 176.16 62.62 175.69 63.23 175.2 63.79 C 174.71 64.36 174.25 64.78 173.83 65.04 C 173.4 65.3 172.96 65.43 172.5 65.43 C 172.27 65.43 172.06 65.37 171.88 65.25 C 171.7 65.12 171.62 64.95 171.62 64.74 C 171.62 64.24 171.86 63.73 172.34 63.2 C 172.82 62.66 173.35 62.23 173.95 61.9 C 174.54 61.56 175.05 61.37 175.49 61.32 L 175.77 61.36 C 175.86 61.35 176.18 61.01 176.75 60.33 C 177.31 59.66 177.6 59.3 177.6 59.26 C 177.61 59.22 177.6 59.2 177.58 59.2 L 177.33 59.4 C 176.66 60.02 176.14 60.33 175.77 60.33 C 175.53 60.33 175.41 60.16 175.41 59.83 C 175.41 59.38 175.78 58.66 176.52 57.68 C 177.25 56.71 177.8 56.22 178.14 56.22 C 178.17 56.22 178.2 56.23 178.23 56.24 C 178.48 56.31 178.61 56.39 178.61 56.51 C 178.61 56.55 178.6 56.59 178.57 56.61 C 178.55 56.63 178.46 56.72 178.31 56.87 C 178.15 57.02 178 57.18 177.85 57.34 C 177.7 57.51 177.54 57.69 177.37 57.88 C 176.99 58.32 176.8 58.66 176.8 58.88 C 176.8 58.93 176.82 58.96 176.88 58.96 C 176.94 58.96 177.05 58.91 177.21 58.81 C 178.47 57.95 179.46 57.13 180.16 56.35 C 180.23 56.23 180.32 56.16 180.43 56.16 "/><path d="M 145.61 68.14 C 145.42 68.14 145.21 68.14 144.99 68.13 C 144.77 68.12 144.55 68.1 144.33 68.08 C 144.11 68.06 143.91 68.04 143.73 68.02 L 143.73 67.19 C 143.92 67.21 144.11 67.22 144.3 67.24 C 144.49 67.25 144.68 67.26 144.85 67.27 C 145.02 67.27 145.17 67.27 145.3 67.27 C 145.55 67.27 145.75 67.27 145.89 67.24 C 146.03 67.22 146.13 67.19 146.2 67.14 C 146.25 67.1 146.29 67.05 146.31 67.01 C 146.34 66.96 146.35 66.9 146.35 66.84 C 146.36 66.77 146.36 66.7 146.36 66.61 C 146.36 66.5 146.36 66.4 146.34 66.32 C 146.34 66.25 146.31 66.19 146.28 66.15 C 146.25 66.11 146.2 66.08 146.13 66.05 C 146.06 66.04 145.98 66.02 145.88 66.01 L 144.71 65.88 C 144.49 65.85 144.3 65.79 144.15 65.71 C 144 65.64 143.89 65.54 143.8 65.41 C 143.72 65.29 143.66 65.14 143.63 64.97 C 143.6 64.8 143.59 64.61 143.59 64.39 C 143.59 64.06 143.63 63.79 143.73 63.59 C 143.83 63.39 143.96 63.23 144.14 63.13 C 144.31 63.03 144.51 62.96 144.74 62.93 C 144.97 62.89 145.23 62.88 145.5 62.88 C 145.7 62.88 145.9 62.88 146.11 62.89 C 146.32 62.91 146.51 62.93 146.7 62.95 C 146.89 62.96 147.05 62.99 147.18 63.02 L 147.18 63.84 C 147.05 63.82 146.9 63.8 146.73 63.79 C 146.57 63.77 146.4 63.77 146.22 63.76 C 146.04 63.75 145.87 63.75 145.71 63.75 C 145.48 63.75 145.29 63.75 145.15 63.77 C 145.02 63.79 144.91 63.82 144.84 63.87 C 144.75 63.91 144.7 63.97 144.68 64.05 C 144.66 64.13 144.66 64.23 144.66 64.35 C 144.66 64.5 144.66 64.61 144.68 64.69 C 144.7 64.77 144.75 64.82 144.83 64.85 C 144.9 64.88 145.02 64.9 145.17 64.93 L 146.33 65.05 C 146.47 65.07 146.6 65.1 146.71 65.13 C 146.83 65.16 146.94 65.22 147.04 65.29 C 147.13 65.37 147.21 65.48 147.27 65.62 C 147.31 65.68 147.34 65.76 147.36 65.86 C 147.38 65.95 147.39 66.05 147.41 66.17 C 147.42 66.29 147.43 66.41 147.43 66.55 C 147.43 66.84 147.4 67.08 147.34 67.27 C 147.28 67.47 147.2 67.62 147.09 67.74 C 146.99 67.86 146.86 67.94 146.71 68 C 146.55 68.06 146.39 68.1 146.21 68.12 C 146.02 68.13 145.82 68.14 145.61 68.14 "/><path d="M 149.09 68.08 L 149.09 63.84 L 147.59 63.84 L 147.59 62.94 L 151.65 62.94 L 151.65 63.84 L 150.15 63.84 L 150.15 68.08 Z M 149.09 68.08 "/><path d="M 154.09 68.14 C 153.72 68.14 153.42 68.12 153.17 68.08 C 152.93 68.03 152.73 67.96 152.58 67.86 C 152.43 67.76 152.31 67.62 152.24 67.44 C 152.16 67.26 152.11 67.04 152.09 66.76 C 152.06 66.49 152.04 66.17 152.04 65.79 L 152.04 62.94 L 153.11 62.94 L 153.11 66.05 C 153.11 66.32 153.11 66.54 153.13 66.7 C 153.15 66.86 153.19 66.98 153.25 67.07 C 153.3 67.15 153.4 67.21 153.54 67.23 C 153.67 67.26 153.86 67.27 154.09 67.27 C 154.32 67.27 154.5 67.26 154.64 67.23 C 154.77 67.21 154.86 67.15 154.93 67.07 C 154.98 66.98 155.02 66.86 155.03 66.7 C 155.05 66.54 155.05 66.32 155.05 66.05 L 155.05 62.94 L 156.12 62.94 L 156.12 65.79 C 156.12 66.17 156.11 66.49 156.08 66.76 C 156.05 67.04 156 67.26 155.93 67.44 C 155.85 67.62 155.74 67.76 155.59 67.86 C 155.44 67.96 155.24 68.03 155 68.08 C 154.75 68.12 154.45 68.14 154.09 68.14 "/><path d="M 157.82 67.21 L 158.44 67.21 C 158.68 67.21 158.88 67.21 159.04 67.2 C 159.2 67.19 159.32 67.16 159.41 67.11 C 159.5 67.05 159.57 66.96 159.61 66.84 C 159.66 66.72 159.68 66.55 159.7 66.34 C 159.71 66.12 159.71 65.85 159.71 65.51 C 159.71 65.17 159.71 64.89 159.7 64.68 C 159.68 64.47 159.66 64.3 159.61 64.18 C 159.57 64.06 159.5 63.97 159.41 63.92 C 159.32 63.86 159.19 63.83 159.04 63.82 C 158.88 63.81 158.68 63.8 158.44 63.8 L 157.82 63.8 Z M 156.76 68.08 L 156.76 62.94 L 158.49 62.94 C 158.93 62.94 159.3 62.96 159.58 63 C 159.87 63.05 160.09 63.13 160.25 63.24 C 160.41 63.36 160.53 63.51 160.61 63.7 C 160.68 63.89 160.72 64.14 160.74 64.44 C 160.76 64.73 160.77 65.09 160.77 65.51 C 160.77 65.93 160.76 66.29 160.74 66.58 C 160.72 66.88 160.68 67.12 160.61 67.32 C 160.53 67.51 160.41 67.66 160.25 67.78 C 160.09 67.89 159.87 67.97 159.58 68.02 C 159.3 68.06 158.93 68.08 158.49 68.08 Z M 156.76 68.08 "/><path d="M 161.3 62.94 L 162.37 62.94 L 162.37 68.08 L 161.3 68.08 Z M 161.3 62.94 "/><path d="M 165.05 67.28 C 165.27 67.28 165.45 67.27 165.59 67.26 C 165.72 67.25 165.83 67.21 165.91 67.15 C 165.98 67.09 166.04 67 166.09 66.88 C 166.13 66.75 166.15 66.58 166.16 66.36 C 166.17 66.14 166.17 65.86 166.17 65.51 C 166.17 65.16 166.17 64.88 166.16 64.66 C 166.15 64.44 166.13 64.27 166.09 64.14 C 166.04 64.02 165.98 63.93 165.91 63.87 C 165.83 63.81 165.72 63.78 165.59 63.76 C 165.45 63.75 165.27 63.75 165.05 63.75 C 164.84 63.75 164.67 63.75 164.52 63.76 C 164.38 63.78 164.27 63.81 164.2 63.87 C 164.12 63.93 164.06 64.02 164.02 64.14 C 163.98 64.27 163.96 64.44 163.95 64.66 C 163.94 64.88 163.94 65.16 163.94 65.51 C 163.94 65.86 163.94 66.14 163.95 66.36 C 163.96 66.58 163.98 66.75 164.02 66.88 C 164.06 67 164.12 67.09 164.2 67.15 C 164.27 67.21 164.38 67.25 164.52 67.26 C 164.67 67.27 164.84 67.28 165.05 67.28 M 165.05 68.14 C 164.63 68.14 164.29 68.12 164.02 68.07 C 163.74 68.02 163.53 67.94 163.38 67.82 C 163.22 67.7 163.11 67.54 163.04 67.34 C 162.96 67.14 162.92 66.89 162.9 66.58 C 162.88 66.28 162.88 65.93 162.88 65.51 C 162.88 65.1 162.88 64.74 162.9 64.44 C 162.92 64.14 162.96 63.88 163.04 63.68 C 163.11 63.48 163.22 63.32 163.38 63.2 C 163.53 63.09 163.74 63 164.02 62.95 C 164.29 62.9 164.63 62.88 165.05 62.88 C 165.47 62.88 165.82 62.9 166.09 62.95 C 166.36 63 166.57 63.09 166.73 63.2 C 166.88 63.32 167 63.48 167.07 63.68 C 167.14 63.88 167.18 64.14 167.21 64.44 C 167.23 64.74 167.23 65.1 167.23 65.51 C 167.23 65.93 167.23 66.28 167.21 66.58 C 167.18 66.89 167.14 67.14 167.07 67.34 C 167 67.54 166.88 67.7 166.73 67.82 C 166.57 67.94 166.36 68.02 166.09 68.07 C 165.82 68.12 165.47 68.14 165.05 68.14 "/><path d="M 139.23 56.5 C 139.41 56.06 139.76 55.02 139.54 53.7 C 139.36 52.55 138.83 51.76 138.54 51.38 L 132.22 51.38 C 132.68 51.48 134.68 51.96 136.02 53.8 C 137.48 55.8 137.07 57.92 136.98 58.3 Z M 139.23 56.5 "/><path d="M 140.27 58.62 C 139.17 59.48 138.07 60.33 136.96 61.18 C 136.09 62.95 135.23 64.77 134.4 66.64 C 134.18 67.12 133.97 67.61 133.77 68.09 L 140.33 68.09 C 139.52 67.81 138.46 67.25 138.13 66.21 C 138.11 66.13 138.09 66.06 138.08 66 C 137.8 64.64 138.35 63.15 138.95 61.66 C 139.34 60.72 139.77 59.71 140.27 58.62 "/><path d="M 149.03 51.38 L 146.66 51.38 C 141.58 55.24 136.43 59.34 131.24 63.69 C 129.47 65.18 127.73 66.66 126.03 68.14 L 128.4 68.14 C 129.27 67.44 130.68 66.31 132.41 64.93 C 138.28 60.26 140.24 58.8 143.63 55.98 C 144.89 54.94 146.77 53.37 149.03 51.38 "/></symbol>
+    <symbol id="x" viewBox="125.73 51.08 23.60 17.36" fill="currentColor"><path d="M 139.23 56.5 C 139.41 56.06 139.76 55.02 139.54 53.7 C 139.36 52.55 138.83 51.76 138.54 51.38 L 132.22 51.38 C 132.68 51.48 134.68 51.96 136.02 53.8 C 137.48 55.8 137.07 57.92 136.98 58.3 Z M 139.23 56.5 "/><path d="M 140.27 58.62 C 139.17 59.48 138.07 60.33 136.96 61.18 C 136.09 62.95 135.23 64.77 134.4 66.64 C 134.18 67.12 133.97 67.61 133.77 68.09 L 140.33 68.09 C 139.52 67.81 138.46 67.25 138.13 66.21 C 138.11 66.13 138.09 66.06 138.08 66 C 137.8 64.64 138.35 63.15 138.95 61.66 C 139.34 60.72 139.77 59.71 140.27 58.62 "/><path d="M 149.03 51.38 L 146.66 51.38 C 141.58 55.24 136.43 59.34 131.24 63.69 C 129.47 65.18 127.73 66.66 126.03 68.14 L 128.4 68.14 C 129.27 67.44 130.68 66.31 132.41 64.93 C 138.28 60.26 140.24 58.8 143.63 55.98 C 144.89 54.94 146.77 53.37 149.03 51.38 "/></symbol>
+    <pattern id="xp" width="64" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+      <use href="#x" x="0" y="0" width="64" height="48" style="color:#DEE2E1"/>
+    </pattern>
+    <pattern id="xpd" width="64" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+      <use href="#x" x="0" y="0" width="64" height="48" style="color:#1C293A"/>
+    </pattern>
+    <symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="chk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m7.5 12.3 3 3 6-6.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 12h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="tg" viewBox="0 0 24 24"><path d="M21.5 4.2 2.9 11.4c-1.2.5-1.2 1.2 0 1.6l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.8-1.5-1.2ZM9.7 14.6l8.9-5.6c.4-.3.8-.1.5.2l-7.6 6.9-.3 3.2-1.5-4.7Z" fill="currentColor"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2.2A9.7 9.7 0 0 0 3.6 16.8L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z" fill="currentColor"/></symbol>
+    <symbol id="ph" viewBox="0 0 24 24"><path d="M5 3h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 5.3 5.3l1.4-2.2L19 13.5V17a2 2 0 0 1-2 2A14 14 0 0 1 3 5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="ml" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="vk" viewBox="0 0 24 24"><path d="M12.8 17.5c-5.5 0-8.6-3.8-8.7-10h2.8c.1 4.6 2.1 6.5 3.7 6.9V7.5h2.6v3.9c1.6-.2 3.3-2 3.8-3.9h2.6a7.7 7.7 0 0 1-3.5 5 7.9 7.9 0 0 1 4.1 5h-2.9a5 5 0 0 0-4.1-3.6v3.6h-.4Z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-6H9v6H5.5A1.5 1.5 0 0 1 4 19z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2l1.5-2h6l1.5 2h2A1.5 1.5 0 0 1 20 8.5V18a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+    <symbol id="i-ba" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M12 3v18"/><path d="m3.5 15 4-4 4.5 4.5" opacity=".55"/><path d="m12 13 3-3 5.5 5.5"/></symbol>
+    <symbol id="i-q" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5A1.5 1.5 0 0 1 6.5 4h11A1.5 1.5 0 0 1 19 5.5v10a1.5 1.5 0 0 1-1.5 1.5H10l-4 3.5V17h0a1 1 0 0 1-1-1z"/><path d="M10 9a2 2 0 1 1 2.7 1.9c-.4.2-.7.5-.7 1v.3"/><circle cx="12" cy="14.3" r=".4" fill="currentColor"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-lr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></symbol>
+    <symbol id="i-polish" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2" stroke-dasharray="2 2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  </defs>
+</svg>
+
+<!-- APP BAR -->
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a href="#top" class="logo" aria-label="Xterity Studio, наверх"><svg viewBox="0 0 55.63 17.36"><use href="#logo"/></svg></a>
+    <a class="icon-btn tap" href="https://t.me/" target="_blank" rel="noopener" aria-label="Написать в Telegram"><svg><use href="#tg"/></svg></a>
+    <a class="icon-btn lime tap" href="tel:+79912666667" aria-label="Позвонить"><svg><use href="#ph"/></svg></a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="top" data-tab="top">
+  <div class="hero-bg hood" aria-hidden="true">
+    <canvas class="hood-layer js-hood-gloss"></canvas>
+    <canvas class="hood-layer js-hood-scratched"></canvas>
+    <div class="hood-pad js-hood-pad"></div>
+  </div>
+  <span class="hood-hint js-hood-hint" aria-hidden="true"><svg><use href="#i-polish"/></svg><b class="js-hood-hint-t">Проведите пальцем по капоту</b></span>
+  <span class="eyebrow rv" style="color:var(--lime)">Реставрация ЛКП и кожи · Москва и МО</span>
+  <h1 class="rv d1">Выездной <em>детейлинг</em></h1>
+  <p class="rv d2">Убираем сколы, царапины и потёртости кожи у&nbsp;Вас на&nbsp;парковке. Без перекраса и&nbsp;поездки в&nbsp;сервис.</p>
+  <div class="hero-cta rv d3">
+    <button class="btn btn-lime tap" data-sheet>Оценить по фото <svg><use href="#arr"/></svg></button>
+    <a href="#works" class="btn btn-ghost tap">Работы</a>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="sec" id="why" data-tab="top">
+  <div class="sec-h rv"><span class="eyebrow">Почему Xterity</span><h2>Мастерская приезжает к&nbsp;Вам</h2></div>
+  <div class="adv">
+    <div class="adv-i rv"><div class="adv-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div><h3>Один мастер</h3><p>Ведёт заказ от заявки до акта</p></div>
+    <div class="adv-i rv d1"><div class="adv-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15h18M5 15l1.7-5.1A2 2 0 0 1 8.6 8.5h6.8a2 2 0 0 1 1.9 1.4L19 15"/><path d="M5 15v3h3v-3M16 15v3h3v-3"/></svg></div><h3>Без перекраса</h3><p>Заводское ЛКП и цена авто сохраняются</p></div>
+    <div class="adv-i rv"><div class="adv-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div><h3>Студия с собой</h3><p>Свет, толщиномер, своё питание</p></div>
+    <div class="adv-i rv d1"><div class="adv-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div><h3>Цена в смете</h3><p>Сумма фиксируется до начала работ</p></div>
+    <div class="adv-i rv"><div class="adv-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><h3>Работа по NDA</h3><p>Авто и адрес не публикуем</p></div>
+    <div class="adv-i rv d1"><div class="adv-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="2.5"/><circle cx="12" cy="13" r="3.5"/><path d="M8.5 6 10 3.5h4L15.5 6"/></svg></div><h3>Фотоотчёт</h3><p>Снимаем до, этапы и результат</p></div>
+  </div>
+  <div class="master rv">
+    <svg class="ptn" aria-hidden="true"><rect width="100%" height="100%" fill="url(#xp)"/></svg>
+    <i><svg viewBox="0 0 23.60 17.36"><use href="#x"/></svg></i>
+    <p><b>Александр, основатель</b>Каждую работу принимаю сам и ставлю подпись в акте.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec dark" id="services" data-tab="services">
+  <div class="sec-h rv"><span class="eyebrow">Услуги и цены</span><h2>Восстанавливаем то, что <span class="hl">другие</span> перекрашивают</h2></div>
+  <!-- PRICE: цены по классам авто. Переключатель меняет data-k у .price -->
+  <div class="price" id="price" data-k="1">
+    <div class="kls" role="group" aria-label="Класс автомобиля">
+      <button type="button" data-k="1" aria-pressed="true">1 класс<small>седан, хэтчбек</small></button>
+      <button type="button" data-k="2" aria-pressed="false">2 класс<small>бизнес, кроссовер</small></button>
+      <button type="button" data-k="3" aria-pressed="false">3 класс<small>внедорожник</small></button>
+    </div>
+    <p class="kls-hint">Класс авто мастер уточнит по модели</p>
+
+    <details class="pc" open>
+      <summary><h4>Полировка кузова<small>Освежающая или глубокая</small></h4><span class="from"><i class="k1">от 30&nbsp;000&nbsp;₽</i><i class="k2">от 35&nbsp;000&nbsp;₽</i><i class="k3">от 40&nbsp;000&nbsp;₽</i></span><span class="pl"></span></summary>
+      <ul class="pl-list">
+        <li><span>Освежающая полировка<small>Без режущих абразивных паст<i class="k3">, в конце — жидкое стекло</i></small></span><b><i class="k1">30&nbsp;000&nbsp;₽</i><i class="k2">35&nbsp;000&nbsp;₽</i><i class="k3">40&nbsp;000&nbsp;₽</i></b></li>
+        <li><span>Глубокая полировка в 3 этапа<small class="k3">В конце — керамика в 2 слоя</small></span><b><i class="k1">50&nbsp;000&nbsp;₽</i><i class="k2">60&nbsp;000&nbsp;₽</i><i class="k3">70&nbsp;000&nbsp;₽</i></b></li>
+      </ul>
+      <p class="pl-note"><b>В подарок</b> к любой полировке: чистим лобовое и боковые стёкла от водного камня и наносим антидождь.</p>
+    </details>
+
+    <details class="pc">
+      <summary><h4>Химчистка салона<small>Поэлементно, собираем под задачу</small></h4><span class="from">от 500&nbsp;₽</span><span class="pl"></span></summary>
+      <ul class="pl-list">
+        <li><span>Сиденье</span><b>2&nbsp;700&nbsp;₽</b></li>
+        <li><span>Задний диван</span><b><i class="k1">4&nbsp;000&nbsp;₽</i><i class="k2">4&nbsp;500&nbsp;₽</i><i class="k3">6&nbsp;000&nbsp;₽</i></b></li>
+        <li class="k3"><span>Третий ряд<small>Два сиденья и пол</small></span><b>9&nbsp;500&nbsp;₽</b></li>
+        <li><span>Дверь</span><b>2&nbsp;500&nbsp;₽</b></li>
+        <li><span>Потолок тканевый</span><b><i class="k1">4&nbsp;000&nbsp;₽</i><i class="k2">5&nbsp;000&nbsp;₽</i><i class="k3">6&nbsp;000&nbsp;₽</i></b></li>
+        <li><span>Ковролин<small>Без снятия сидений</small></span><b><i class="k1">4&nbsp;000&nbsp;₽</i><i class="k2">5&nbsp;000&nbsp;₽</i><i class="k3">6&nbsp;000&nbsp;₽</i></b></li>
+        <li><span>Центральная консоль и подлокотник</span><b><i class="k1">2&nbsp;000&nbsp;₽</i><i class="k2">2&nbsp;500&nbsp;₽</i><i class="k3">3&nbsp;000&nbsp;₽</i></b></li>
+        <li><span>Рулевое колесо</span><b>1&nbsp;500&nbsp;₽</b></li>
+        <li><span>Коврик передний</span><b>1&nbsp;200&nbsp;₽</b></li>
+        <li><span>Коврик задний</span><b><i class="k1">2&nbsp;000&nbsp;₽</i><i class="k2">2&nbsp;500&nbsp;₽</i><i class="k3">2&nbsp;000&nbsp;₽</i></b></li>
+        <li><span>Багажное отделение</span><b><i class="k1">2&nbsp;000&nbsp;₽</i><i class="k2">2&nbsp;500&nbsp;₽</i><i class="k3">5&nbsp;000&nbsp;₽</i></b></li>
+        <li><span>Уборка багажного отделения</span><b>500&nbsp;₽</b></li>
+        <li><span>Задняя или выдвижная полка</span><b><i class="k1">1&nbsp;000&nbsp;₽</i><i class="k2">1&nbsp;500&nbsp;₽</i><i class="k3">2&nbsp;000&nbsp;₽</i></b></li>
+        <li><span>Отсек запасного колеса</span><b>2&nbsp;000&nbsp;₽</b></li>
+        <li><span>Снятие сиденья<small>За 1 шт., цена зависит от сложности</small></span><b>от 2&nbsp;000&nbsp;₽</b></li>
+      </ul>
+      <p class="pl-sub">Для всех классов</p>
+      <ul class="pl-list">
+        <li><span>Торпеда</span><b>3&nbsp;000&nbsp;₽</b></li>
+        <li><span>Детское кресло</span><b>3&nbsp;000&nbsp;₽</b></li>
+        <li><span>Тканевое сиденье моющим пылесосом<small>Доплата за 1 сиденье</small></span><b>+1&nbsp;500&nbsp;₽</b></li>
+        <li><span>Сложные загрязнения<small>Кровь, мясные и молочные продукты. За элемент</small></span><b>от 1&nbsp;000&nbsp;₽</b></li>
+        <li><span>Озонация салона</span><b>от 1&nbsp;000&nbsp;₽</b></li>
+        <li><span>Компьютерная диагностика<small>Со сбросом ошибок</small></span><b>от 1&nbsp;000&nbsp;₽</b></li>
+      </ul>
+    </details>
+
+    <details class="pc">
+      <summary><h4>Кожа салона<small>Реставрация, покраска, защита</small></h4><span class="from">от 1&nbsp;500&nbsp;₽</span><span class="pl"></span></summary>
+      <ul class="pl-list">
+        <li><span>Покраска и реставрация кожи<small>Порезы, прожоги, потёртости, трещины, выгорание. Подбор цвета и защитный лак, любые марки. Без перешива</small></span><b>от 6&nbsp;000&nbsp;₽</b></li>
+        <li><span>Керамическая защита сиденья<small>За 1 сиденье</small></span><b>3&nbsp;000&nbsp;₽</b></li>
+        <li><span>Деликатный уход за кожей<small>За элемент</small></span><b>1&nbsp;500&nbsp;₽</b></li>
+        <li><span>Демонтаж элемента салона<small>За 1 шт., цена зависит от сложности</small></span><b>от 2&nbsp;000&nbsp;₽</b></li>
+      </ul>
+      <p class="pl-note">Точную цену реставрации мастер назовёт после осмотра или по фото.</p>
+    </details>
+
+    <details class="pc">
+      <summary><h4>Кузов и стёкла<small>Сколы, царапины, антидождь</small></h4><span class="from">от 1&nbsp;000&nbsp;₽</span><span class="pl"></span></summary>
+      <ul class="pl-list">
+        <li><span>Реставрация сколов и царапин на кузове<small>За услугу</small></span><b>от 7&nbsp;000&nbsp;₽</b></li>
+        <li><span>Ремонт сколов и трещин на стекле</span><b>от 1&nbsp;000&nbsp;₽</b></li>
+        <li><span>Антидождь, лобовое стекло</span><b>3&nbsp;000&nbsp;₽</b></li>
+        <li><span>Антидождь, передняя полусфера<small>Защита до 4 месяцев</small></span><b>4&nbsp;500&nbsp;₽</b></li>
+      </ul>
+    </details>
+  </div>
+
+  <!-- PACKAGES -->
+  <div class="pkg" id="packages">
+    <h3 class="rv">Пакеты обслуживания</h3>
+    <div class="pk light rv">
+      <svg class="ptn" aria-hidden="true"><rect width="100%" height="100%" fill="url(#xpd)"/></svg>
+      <span class="tag">Сезонный · со скидкой</span>
+      <h4>Годовое обслуживание салона и кузова</h4>
+      <p>Перед каждым сезоном мастер приезжает к Вам или забирает авто в мастерскую.</p>
+      <ol>
+        <li>Уборка и химчистка салона</li>
+        <li>Ремонт салона, если нужен</li>
+        <li>Озонация и удаление запахов</li>
+        <li>Сколы, царапины, лёгкая или глубокая полировка</li>
+        <li>Чистка всех стёкол и антидождь</li>
+        <li>Обновление жидкого стекла, если авто не в керамике</li>
+      </ol>
+      <p>Состав можно менять под Ваш автомобиль.</p>
+      <button class="btn btn-navy tap" data-sheet="Пакет сезонный" style="margin-top:14px">Рассчитать пакет <svg><use href="#arr"/></svg></button>
+    </div>
+    <div class="pk line rv">
+      <span class="tag">Месячный · личный детейлер</span>
+      <h4>Постоянное обслуживание без записи</h4>
+      <ul>
+        <li>Скидка на любые услуги из прайса</li>
+        <li>Не нужно записываться: дату и время согласуете напрямую с мастером</li>
+      </ul>
+      <button class="btn btn-lime tap" data-sheet="Пакет месячный">Подключить <svg><use href="#arr"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="sec works" id="works" data-tab="works">
+  <div class="sec-h rv"><span class="eyebrow">Портфолио</span><h2>До и после</h2><p class="muted">Потяните ползунок, чтобы сравнить</p></div>
+  <div class="hs start rv"><div class="chips" id="cases" role="tablist"></div><button class="hs-btn tap" type="button" aria-label="Листать работы"><svg><use href="#i-chev"/></svg></button></div>
+  <div class="ba rv" id="ba" role="slider" aria-label="Сравнение до и после" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+    <img class="af" alt="">
+    <div class="bf"><img alt=""></div>
+    <div class="line"></div>
+    <div class="knob"><svg><use href="#i-lr"/></svg></div>
+    <span class="lbl l">До</span><span class="lbl r">После</span>
+  </div>
+  <div class="ba-cap rv"><div><b id="ba-t"></b><span id="ba-m"></span></div><button class="btn btn-navy tap" data-sheet style="height:44px;padding:0 16px">Хочу так же</button></div>
+  <div class="hs hs-strip start"><div class="strip" id="strip"></div><button class="hs-btn tap" type="button" aria-label="Листать фото"><svg><use href="#i-chev"/></svg></button></div>
+  <p class="note">Публикуем машины только с согласия владельцев. Полные кейсы пришлём по запросу.</p>
+</section>
+
+<!-- PROCESS -->
+<section class="sec" id="process" data-tab="faq">
+  <div class="sec-h rv"><span class="eyebrow">Как это работает</span><h2>Четыре шага без сюрпризов</h2></div>
+  <div class="steps">
+    <div class="step rv"><div class="n">01</div><div><h3>Фото</h3><p>Присылаете фото повреждений. Оценка за 30 минут.</p></div></div>
+    <div class="step rv"><div class="n">02</div><div><h3>Смета</h3><p>Фиксируем работы, срок и цену. Сумма не меняется.</p></div></div>
+    <div class="step rv"><div class="n">03</div><div><h3>Выезд</h3><p>Приезжаем в гараж, на паркинг или к офису. Можно ночью.</p></div></div>
+    <div class="step rv"><div class="n">04</div><div><h3>Сдача</h3><p>Акт с подписью мастера, 48 часов на доработку, гарантия до 30 дней.</p></div></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq" data-tab="faq" style="padding-top:8px">
+  <div class="sec-h rv"><span class="eyebrow">Вопросы</span><h2>Коротко о главном</h2></div>
+  <div class="faq rv" id="qa">
+    <div class="qa on"><button aria-expanded="true">Где проходят работы?<span class="pl"></span></button><div class="ans"><div><p>В гараже, на подземном паркинге ЖК или бизнес-центра, во дворе дома. Свет, питание и материалы мастер привозит сам. Доступ на паркинг поможем согласовать с управляющей компанией.</p></div></div></div>
+    <div class="qa"><button aria-expanded="false">Будет ли видно место ремонта?<span class="pl"></span></button><div class="ans"><div><p>Краску подбираем по коду и проверяем на тест-карте. На большинстве оттенков ремонт не видно с обычного расстояния. Если без перекраса хорошо не получится, скажем об этом до начала.</p></div></div></div>
+    <div class="qa"><button aria-expanded="false">Сколько это занимает?<span class="pl"></span></button><div class="ans"><div><p>Один-два скола: 3–5 часов. Кожаное сиденье: от 4 часов. Полировка кузова: 1–2 дня. Точный срок пишем в смете.</p></div></div></div>
+    <div class="qa"><button aria-expanded="false">Почему дороже, чем в сервисе?<span class="pl"></span></button><div class="ans"><div><p>В цену входят работа опытного мастера, проверенные материалы, страховка и гарантия. Вы не тратите время на дорогу, а машина не уезжает из Вашего гаража.</p></div></div></div>
+    <div class="qa"><button aria-expanded="false">Работаете с юрлицами?<span class="pl"></span></button><div class="ans"><div><p>Да. Договор, безналичный расчёт, закрывающие документы и отчёт по каждой машине. Для автопарков есть отдельные условия.</p></div></div></div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="sec dark contacts" id="contacts" data-tab="faq">
+  <svg class="ptn" aria-hidden="true"><rect width="100%" height="100%" fill="url(#xp)"/></svg>
+  <div class="sec-h rv" style="position:relative"><span class="eyebrow">Оценка бесплатно</span><h2>Пришлите фото, <span class="hl">ответим за 30&nbsp;минут</span></h2></div>
+  <div class="cgrid rv">
+    <button class="cbtn main tap" data-sheet><i><svg><use href="#i-cam"/></svg></i><div><b>Оставить заявку</b><br><span>Мастер напишет сам</span></div></button>
+    <a class="cbtn tap" href="https://t.me/" target="_blank" rel="noopener"><i><svg><use href="#tg"/></svg></i><b>Telegram</b><span>Пишите в любое время</span></a>
+    <a class="cbtn tap" href="https://wa.me/79912666667" target="_blank" rel="noopener"><i><svg><use href="#wa"/></svg></i><b>WhatsApp</b><span>+7 991 266-66-67</span></a>
+    <a class="cbtn tap" href="tel:+79912666667"><i><svg><use href="#ph"/></svg></i><b>Позвонить</b><span>+7 991 266-66-67</span></a>
+    <a class="cbtn tap" href="mailto:xterity.studio@yandex.ru"><i><svg><use href="#ml"/></svg></i><b>Почта</b><span>xterity.studio@yandex.ru</span></a>
+  </div>
+  <p class="muted rv" style="font-size:12.5px;margin-top:14px;position:relative">Москва и область · ежедневно по записи, 24/7</p>
+</section>
+</main>
+
+<footer class="ftr">
+  <a href="#top" class="logo" aria-label="Xterity Studio"><svg viewBox="0 0 55.63 17.36"><use href="#logo"/></svg></a>
+  <a href="https://vk.com/" target="_blank" rel="noopener" class="icon-btn" aria-label="ВКонтакте"><svg><use href="#vk"/></svg></a>
+  <nav><span>© 2026 Xterity Studio</span><a href="#">Политика конфиденциальности</a></nav>
+</footer>
+
+<!-- TAB BAR -->
+<nav class="tabbar" id="tabbar" aria-label="Разделы">
+  <a href="#top" class="tab on" data-t="top"><svg><use href="#i-home"/></svg>Главная</a>
+  <a href="#services" class="tab" data-t="services"><svg><use href="#i-grid"/></svg>Услуги</a>
+  <button class="tab tab-main" data-sheet aria-label="Оценить по фото"><i><svg><use href="#i-cam"/></svg></i>Оценка</button>
+  <a href="#works" class="tab" data-t="works"><svg><use href="#i-ba"/></svg>Работы</a>
+  <a href="#faq" class="tab" data-t="faq"><svg><use href="#i-q"/></svg>Вопросы</a>
+</nav>
+
+<!-- REQUEST SHEET -->
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-t" aria-hidden="true">
+  <div class="grab" id="grab"></div>
+  <form class="form" id="form" novalidate>
+    <div class="fields">
+      <h3 id="sheet-t">Оценка по фото</h3>
+      <p class="sub-t">Оставьте контакт и, если удобно, приложите фото. Мастер напишет и назовёт цену.</p>
+      <div class="fld"><input id="f-name" placeholder=" " autocomplete="given-name" required><label for="f-name">Ваше имя</label></div>
+      <div class="fld"><input id="f-tel" type="tel" inputmode="tel" placeholder=" " autocomplete="tel" required><label for="f-tel">Телефон</label></div>
+      <span class="lbl-t">Что нужно</span>
+      <div class="pick" id="pick"></div>
+      <div class="fld"><input id="f-car" placeholder=" "><label for="f-car">Марка и модель</label></div>
+      <div class="ph">
+        <label class="ph-add tap"><input type="file" id="f-photo" accept="image/*" multiple><svg><use href="#i-cam"/></svg><span><b>Приложить фото</b><small>По желанию, до 5 снимков</small></span></label>
+        <div class="ph-list" id="ph-list"></div>
+      </div>
+      <input class="hp" name="website" id="f-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <span class="lbl-t">Где ответить</span>
+      <div class="seg">
+        <label><input type="radio" name="m" value="tg" checked><span>Telegram</span></label>
+        <label><input type="radio" name="m" value="wa"><span>WhatsApp</span></label>
+        <label><input type="radio" name="m" value="call"><span>Звонок</span></label>
+      </div>
+      <button class="btn btn-lime btn-block tap" type="submit">Отправить <svg><use href="#arr"/></svg></button>
+      <p class="form-err" id="form-err" role="alert">Не получилось отправить. Позвоните нам: <a href="tel:+79912666667">+7&nbsp;991&nbsp;266-66-67</a></p>
+      <small>Нажимая кнопку, Вы соглашаетесь с <a href="#">политикой обработки данных</a></small>
+    </div>
+    <div class="ok">
+      <div class="ic"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>Заявка принята</h3>
+      <p>Мастер свяжется с Вами в ближайшее время.</p>
+      <button type="button" class="btn btn-navy btn-block tap" data-close>Готово</button>
+    </div>
+  </form>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Фото работы">
+  <button class="icon-btn x tap" aria-label="Закрыть"><svg><use href="#i-x"/></svg></button>
+  <img alt="">
+  <div class="lb-cap"></div>
+</div>
+
+<script>
+/* polish-engine:start (generated from experiments/particle-foam/components/ui/scratch-polish-engine.ts by build-polish.mjs, do not edit here) */
+/**
+ * Scratch polishing effect.
+ * Bottom canvas: glossy lacquered car hood.
+ * Top canvas: the same hood, dull, with swirl marks, scratches, chips and dust.
+ * The pointer works like a polishing pad: it erases the top canvas, revealing the gloss.
+ * Both layers are drawn from code, so they line up pixel for pixel.
+ */
+
+                                
+                             
+                                 
+                                                                                                               
+                           
+                                                                                             
+                             
+                                           
+                                                                   
+                               
+                                                                                    
+                       
+                  
+ 
+
+                               
+                      
+                        
+ 
+
+                        
+
+function mulberry32(seed        )      {
+    return () => {
+        seed |= 0;
+        seed = (seed + 0x6d2b79f5) | 0;
+        let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+}
+
+function paintGloss(ctx                          , w        , h        , rnd     ) {
+    const L = Math.hypot(w, h);
+
+    // Deep blue-black lacquer
+    const base = ctx.createLinearGradient(0, 0, 0, h);
+    base.addColorStop(0, '#0a111c');
+    base.addColorStop(0.32, '#1c293a');
+    base.addColorStop(0.5, '#2a3f57');
+    base.addColorStop(0.6, '#101a28');
+    base.addColorStop(1, '#05080d');
+    ctx.fillStyle = base;
+    ctx.fillRect(0, 0, w, h);
+
+    // Soft studio-light reflections running diagonally across the hood
+    ctx.save();
+    ctx.translate(w * 0.55, h * 0.42);
+    ctx.rotate(-0.3);
+    const bands                             = [
+        [-0.42, 0.12, 0.1],
+        [-0.12, 0.24, 0.2],
+        [0.16, 0.06, 0.45],
+        [0.3, 0.18, 0.1],
+    ];
+    for (const [off, thick, a] of bands) {
+        const y = off * h;
+        const t = thick * h;
+        const g = ctx.createLinearGradient(0, y, 0, y + t);
+        g.addColorStop(0, 'rgba(175,200,230,0)');
+        g.addColorStop(0.5, `rgba(175,200,230,${a})`);
+        g.addColorStop(1, 'rgba(175,200,230,0)');
+        ctx.fillStyle = g;
+        ctx.fillRect(-L, y, L * 2, t);
+    }
+    // Softbox reflections: elongated soft-edged light blobs mirrored in the clear coat
+    for (const [bx, by, bw, bh, a] of [
+        [-0.15, -0.32, 0.36, 0.05, 0.5],
+        [0.24, -0.3, 0.2, 0.035, 0.35],
+    ]                                              ) {
+        ctx.save();
+        ctx.translate(bx * w, by * h);
+        ctx.scale(1, bh / bw);
+        const r = bw * w;
+        const g = ctx.createRadialGradient(0, 0, 0, 0, 0, r);
+        g.addColorStop(0, `rgba(235,244,255,${a})`);
+        g.addColorStop(0.45, `rgba(200,220,245,${a * 0.55})`);
+        g.addColorStop(1, 'rgba(170,195,230,0)');
+        ctx.fillStyle = g;
+        ctx.beginPath();
+        ctx.arc(0, 0, r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+    }
+    // Sharp clear-coat highlight
+    ctx.shadowColor = 'rgba(200,225,255,0.8)';
+    ctx.shadowBlur = 14;
+    ctx.strokeStyle = 'rgba(240,248,255,0.7)';
+    ctx.lineWidth = 1.6;
+    ctx.beginPath();
+    ctx.moveTo(-L, 0.19 * h);
+    ctx.lineTo(L, 0.19 * h);
+    ctx.stroke();
+    ctx.restore();
+
+    // Main sky reflection across the upper middle, where the demo pass polishes first
+    ctx.save();
+    ctx.translate(w * 0.5, h * 0.36);
+    ctx.rotate(-0.22);
+    const skyT = Math.max(70, Math.min(w, h) * 0.32);
+    const sky = ctx.createLinearGradient(0, -skyT / 2, 0, skyT / 2);
+    sky.addColorStop(0, 'rgba(160,190,225,0)');
+    sky.addColorStop(0.35, 'rgba(170,200,235,0.32)');
+    sky.addColorStop(0.5, 'rgba(225,238,252,0.55)');
+    sky.addColorStop(0.62, 'rgba(170,200,235,0.28)');
+    sky.addColorStop(1, 'rgba(160,190,225,0)');
+    ctx.fillStyle = sky;
+    ctx.fillRect(-L, -skyT / 2, L * 2, skyT);
+    ctx.shadowColor = 'rgba(210,232,255,0.9)';
+    ctx.shadowBlur = 10;
+    ctx.strokeStyle = 'rgba(245,250,255,0.8)';
+    ctx.lineWidth = 1.4;
+    ctx.beginPath();
+    ctx.moveTo(-L, skyT * 0.08);
+    ctx.lineTo(L, skyT * 0.08);
+    ctx.stroke();
+    ctx.restore();
+
+    // Edge falloff, like the hood curving away from the light
+    const vig = ctx.createRadialGradient(w * 0.5, h * 0.42, 0, w * 0.5, h * 0.42, L * 0.7);
+    vig.addColorStop(0, 'rgba(0,0,0,0)');
+    vig.addColorStop(1, 'rgba(0,0,0,0.6)');
+    ctx.fillStyle = vig;
+    ctx.fillRect(0, 0, w, h);
+
+    // Metallic flake
+    const tile = document.createElement('canvas');
+    tile.width = tile.height = 128;
+    const t = tile.getContext('2d') ;
+    for (let i = 0; i < 900; i++) {
+        t.fillStyle = `rgba(200,218,240,${rnd() * 0.22})`;
+        t.fillRect(rnd() * 128, rnd() * 128, 1, 1);
+    }
+    ctx.save();
+    ctx.globalCompositeOperation = 'screen';
+    ctx.globalAlpha = 0.55;
+    ctx.fillStyle = ctx.createPattern(tile, 'repeat') ;
+    ctx.fillRect(0, 0, w, h);
+    ctx.restore();
+}
+
+function paintScratched(
+    ctx                          ,
+    w        ,
+    h        ,
+    rnd     ,
+    gloss                   ,
+) {
+    const L = Math.hypot(w, h);
+
+    // Start from the same hood
+    ctx.save();
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.drawImage(gloss, 0, 0);
+    ctx.restore();
+
+    // Dull it: less colour, milky haze
+    ctx.save();
+    ctx.globalCompositeOperation = 'saturation';
+    ctx.fillStyle = 'rgba(128,128,128,0.42)';
+    ctx.fillRect(0, 0, w, h);
+    ctx.restore();
+    ctx.fillStyle = 'rgba(118,126,134,0.17)';
+    ctx.fillRect(0, 0, w, h);
+
+    // Water spots and oxidation blotches
+    for (let i = 0; i < 70; i++) {
+        const x = rnd() * w;
+        const y = rnd() * h;
+        const r = 15 + rnd() * 110;
+        const g = ctx.createRadialGradient(x, y, 0, x, y, r);
+        g.addColorStop(0, `rgba(215,215,205,${0.03 + rnd() * 0.05})`);
+        g.addColorStop(1, 'rgba(215,215,205,0)');
+        ctx.fillStyle = g;
+        ctx.fillRect(x - r, y - r, r * 2, r * 2);
+    }
+
+    // Swirl marks (holograms) around a few centres, like a bad car wash
+    const centres = [
+        [0.3, 0.3], [0.72, 0.24], [0.5, 0.62], [0.14, 0.76], [0.86, 0.72],
+    ];
+    ctx.lineCap = 'round';
+    for (const [cx, cy] of centres) {
+        for (let i = 0; i < 340; i++) {
+            const r = 8 + Math.pow(rnd(), 0.7) * L * 0.42;
+            const a0 = rnd() * Math.PI * 2;
+            const len = 0.04 + rnd() * 0.3;
+            ctx.strokeStyle = `rgba(228,235,242,${0.05 + rnd() * 0.17})`;
+            ctx.lineWidth = 0.5 + rnd() * 0.8;
+            ctx.beginPath();
+            ctx.arc(cx * w, cy * h, r, a0, a0 + len);
+            ctx.stroke();
+        }
+    }
+
+    // Everyday scratches: thin, slightly curved, mostly in one direction
+    for (let i = 0; i < 120; i++) {
+        const x = rnd() * w;
+        const y = rnd() * h;
+        const ang = -0.5 + (rnd() - 0.5) * 1.4;
+        const len = 25 + Math.pow(rnd(), 2.4) * 320;
+        const x2 = x + Math.cos(ang) * len;
+        const y2 = y + Math.sin(ang) * len;
+        const bend = (rnd() - 0.5) * len * 0.15;
+        const mx = (x + x2) / 2 - Math.sin(ang) * bend;
+        const my = (y + y2) / 2 + Math.cos(ang) * bend;
+        const lw = 0.4 + rnd() * 0.9;
+        ctx.strokeStyle = 'rgba(0,0,0,0.35)';
+        ctx.lineWidth = lw + 1;
+        ctx.beginPath();
+        ctx.moveTo(x + 0.6, y + 0.8);
+        ctx.quadraticCurveTo(mx + 0.6, my + 0.8, x2 + 0.6, y2 + 0.8);
+        ctx.stroke();
+        ctx.strokeStyle = `rgba(232,239,246,${0.18 + rnd() * 0.45})`;
+        ctx.lineWidth = lw;
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        ctx.quadraticCurveTo(mx, my, x2, y2);
+        ctx.stroke();
+    }
+
+    // A few deep "keyed" scratches down to the primer
+    for (let k = 0; k < 3; k++) {
+        let x = w * (0.15 + rnd() * 0.7);
+        let y = h * (0.15 + rnd() * 0.7);
+        let ang = rnd() * Math.PI * 2;
+        const pts                     = [[x, y]];
+        for (let i = 0; i < 38; i++) {
+            ang += (rnd() - 0.5) * 0.18;
+            const step = 10 + rnd() * 8;
+            x += Math.cos(ang) * step;
+            y += Math.sin(ang) * step;
+            pts.push([x + (rnd() - 0.5) * 1.2, y + (rnd() - 0.5) * 1.2]);
+        }
+        const draw = (style        , width        ) => {
+            ctx.strokeStyle = style;
+            ctx.lineWidth = width;
+            ctx.beginPath();
+            pts.forEach(([px, py], i) => (i ? ctx.lineTo(px, py) : ctx.moveTo(px, py)));
+            ctx.stroke();
+        };
+        draw('rgba(0,0,0,0.55)', 3.6);
+        draw('rgba(240,244,248,0.85)', 1.7);
+        draw('rgba(150,150,140,0.75)', 0.7);
+    }
+
+    // Stone chips: small irregular flakes with a dark rim and grey primer inside
+    for (let i = 0; i < 32; i++) {
+        const x = rnd() * w;
+        const y = rnd() * h;
+        const r = 1.5 + Math.pow(rnd(), 2) * 5.5;
+        ctx.beginPath();
+        for (let p = 0; p < 7; p++) {
+            const a = (p / 7) * Math.PI * 2;
+            const rr = r * (0.6 + rnd() * 0.6);
+            const px = x + Math.cos(a) * rr;
+            const py = y + Math.sin(a) * rr;
+            if (p) ctx.lineTo(px, py);
+            else ctx.moveTo(px, py);
+        }
+        ctx.closePath();
+        ctx.fillStyle = '#c9c8c0';
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(0,0,0,0.55)';
+        ctx.lineWidth = 0.8;
+        ctx.stroke();
+        ctx.fillStyle = '#8e8d85';
+        ctx.beginPath();
+        ctx.arc(x, y, r * 0.35, 0, Math.PI * 2);
+        ctx.fill();
+    }
+
+    // Dust
+    for (let i = 0; i < 520; i++) {
+        ctx.fillStyle = `rgba(222,222,212,${0.15 + rnd() * 0.35})`;
+        ctx.beginPath();
+        ctx.arc(rnd() * w, rnd() * h, 0.3 + rnd() * 0.8, 0, Math.PI * 2);
+        ctx.fill();
+    }
+}
+
+function createPolishEffect(opts               )               {
+    const { gloss, scratched, container, pad, onProgress, onFirstPolish, autoplay = false, seed = 7 } = opts;
+    const gctx = gloss.getContext('2d') ;
+    const sctx = scratched.getContext('2d') ;
+    const probe = document.createElement('canvas');
+    probe.width = 80;
+    probe.height = 50;
+    const pctx = probe.getContext('2d', { willReadFrequently: true }) ;
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let w = 0;
+    let h = 0;
+    let dpr = 1;
+    let radius = 60;
+    // Pointer coordinates are relative to the container.
+    const pointer = { x: 0, y: 0, sx: 0, sy: 0, active: false, seen: false };
+    let raf = 0;
+    let running = false;
+    let lastProgress = -1;
+    let probeTimer = 0;
+    let resizeTimer = 0;
+    let moveTimer = 0;
+    let demo                           = null;
+    let demoPlayed = false;
+    let userPolished = false;
+
+    const paint = () => {
+        const rect = container.getBoundingClientRect();
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = Math.max(1, Math.round(rect.width));
+        h = Math.max(1, Math.round(rect.height));
+        radius = Math.max(36, Math.min(90, Math.min(w, h) * 0.09));
+        for (const c of [gloss, scratched]) {
+            c.width = Math.round(w * dpr);
+            c.height = Math.round(h * dpr);
+            c.style.width = w + 'px';
+            c.style.height = h + 'px';
+        }
+        gctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        sctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        paintGloss(gctx, w, h, mulberry32(seed));
+        sctx.globalCompositeOperation = 'source-over';
+        paintScratched(sctx, w, h, mulberry32(seed + 1), gloss);
+        lastProgress = -1;
+        measure();
+    };
+
+    const stamp = (x        , y        ) => {
+        const g = sctx.createRadialGradient(x, y, 0, x, y, radius);
+        g.addColorStop(0, 'rgba(0,0,0,0.3)');
+        g.addColorStop(0.6, 'rgba(0,0,0,0.17)');
+        g.addColorStop(1, 'rgba(0,0,0,0)');
+        sctx.fillStyle = g;
+        sctx.beginPath();
+        sctx.arc(x, y, radius, 0, Math.PI * 2);
+        sctx.fill();
+    };
+
+    const polish = (x0        , y0        , x1        , y1        ) => {
+        sctx.globalCompositeOperation = 'destination-out';
+        const dist = Math.hypot(x1 - x0, y1 - y0);
+        const steps = Math.max(1, Math.ceil(dist / (radius * 0.2)));
+        for (let i = 1; i <= steps; i++) {
+            stamp(x0 + ((x1 - x0) * i) / steps, y0 + ((y1 - y0) * i) / steps);
+        }
+        sctx.globalCompositeOperation = 'source-over';
+    };
+
+    const measure = () => {
+        pctx.clearRect(0, 0, probe.width, probe.height);
+        pctx.drawImage(scratched, 0, 0, probe.width, probe.height);
+        const data = pctx.getImageData(0, 0, probe.width, probe.height).data;
+        let sum = 0;
+        for (let i = 3; i < data.length; i += 4) sum += data[i];
+        const percent = Math.round((1 - sum / (255 * probe.width * probe.height)) * 100);
+        if (percent !== lastProgress) {
+            lastProgress = percent;
+            onProgress?.(percent);
+        }
+    };
+
+    const showPad = (on         ) => {
+        if (!pad) return;
+        pad.classList.toggle('is-visible', on);
+        if (on) {
+            pad.classList.add('is-polishing');
+            window.clearTimeout(moveTimer);
+            moveTimer = window.setTimeout(() => pad.classList.remove('is-polishing'), 160);
+        }
+    };
+
+    // Short scripted pass: the pad sweeps a figure-eight across the upper middle of the hood.
+    const demoPoint = (t        ) => ({
+        x: w * (0.5 + Math.sin(t * Math.PI * 2) * 0.28),
+        y: h * (0.36 + Math.sin(t * Math.PI * 4) * 0.12),
+    });
+
+    const loop = (now        ) => {
+        if (demo) {
+            const t = Math.min(1, (now - demo.start) / 2200);
+            const p = demoPoint(t);
+            pointer.x = p.x;
+            pointer.y = p.y;
+            pointer.active = true;
+            showPad(true);
+            if (t >= 1) {
+                demo = null;
+                pointer.active = false;
+                showPad(false);
+            }
+        }
+        if (pointer.seen) {
+            const px = pointer.sx;
+            const py = pointer.sy;
+            pointer.sx += (pointer.x - pointer.sx) * 0.35;
+            pointer.sy += (pointer.y - pointer.sy) * 0.35;
+            if (pointer.active && Math.hypot(pointer.sx - px, pointer.sy - py) > 0.3) {
+                polish(px, py, pointer.sx, pointer.sy);
+            }
+            if (pad) {
+                pad.style.setProperty('--x', pointer.sx + 'px');
+                pad.style.setProperty('--y', pointer.sy + 'px');
+            }
+        }
+        raf = requestAnimationFrame(loop);
+    };
+
+    const start = () => {
+        if (running) return;
+        running = true;
+        raf = requestAnimationFrame(loop);
+        probeTimer = window.setInterval(measure, 300);
+        if (autoplay && !demoPlayed && !reduceMotion && !userPolished) {
+            demoPlayed = true;
+            window.setTimeout(() => {
+                if (userPolished || !running) return;
+                const p = demoPoint(0);
+                pointer.x = pointer.sx = p.x;
+                pointer.y = pointer.sy = p.y;
+                pointer.seen = true;
+                demo = { start: performance.now() };
+            }, 700);
+        }
+    };
+
+    const stop = () => {
+        running = false;
+        cancelAnimationFrame(raf);
+        window.clearInterval(probeTimer);
+    };
+
+    const local = (e              ) => {
+        const rect = container.getBoundingClientRect();
+        return { x: e.clientX - rect.left, y: e.clientY - rect.top };
+    };
+
+    const markUser = () => {
+        demo = null;
+        if (!userPolished) {
+            userPolished = true;
+            onFirstPolish?.();
+        }
+    };
+
+    const onMove = (e              ) => {
+        // Mouse polishes on hover; touch and pen polish while pressed.
+        const pressed = e.pointerType === 'mouse' || e.buttons > 0;
+        if (!pressed) return;
+        markUser();
+        const p = local(e);
+        if (!pointer.seen || !pointer.active) {
+            pointer.sx = p.x;
+            pointer.sy = p.y;
+            pointer.seen = true;
+        }
+        pointer.x = p.x;
+        pointer.y = p.y;
+        pointer.active = true;
+        showPad(true);
+    };
+
+    const onDown = (e              ) => {
+        const p = local(e);
+        pointer.sx = pointer.x = p.x;
+        pointer.sy = pointer.y = p.y;
+        pointer.seen = true;
+        pointer.active = true;
+    };
+
+    // On touch, a vertical swipe scrolls the page (the browser cancels the pointer); a sideways drag polishes.
+    const onEnd = () => {
+        pointer.active = false;
+        showPad(false);
+    };
+
+    // Repaint only when the size really changes: a repaint brings the scratches back.
+    const ro = new ResizeObserver(() => {
+        window.clearTimeout(resizeTimer);
+        resizeTimer = window.setTimeout(() => {
+            const rect = container.getBoundingClientRect();
+            if (Math.round(rect.width) !== w || Math.round(rect.height) !== h) paint();
+        }, 200);
+    });
+
+    // Only animate while the hood is on screen.
+    const io = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+            if (entry.isIntersecting) start();
+            else stop();
+        }
+    });
+
+    paint();
+    container.addEventListener('pointermove', onMove);
+    container.addEventListener('pointerdown', onDown);
+    container.addEventListener('pointerup', onEnd);
+    container.addEventListener('pointercancel', onEnd);
+    container.addEventListener('pointerleave', onEnd);
+    ro.observe(container);
+    io.observe(container);
+
+    return {
+        reset: paint,
+        destroy: () => {
+            stop();
+            ro.disconnect();
+            io.disconnect();
+            window.clearTimeout(resizeTimer);
+            window.clearTimeout(moveTimer);
+            container.removeEventListener('pointermove', onMove);
+            container.removeEventListener('pointerdown', onDown);
+            container.removeEventListener('pointerup', onEnd);
+            container.removeEventListener('pointercancel', onEnd);
+            container.removeEventListener('pointerleave', onEnd);
+        },
+    };
+}
+/* polish-engine:end */
+</script>
+<script>
+(()=>{
+  const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+  const buzz=()=>{try{navigator.vibrate&&navigator.vibrate(8)}catch(e){}};
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* app bar */
+  const hdr=$('#hdr');
+  const onScroll=()=>hdr.classList.toggle('solid',scrollY>24);
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  /* reveal */
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -30px 0px'});
+  $$('.rv').forEach(el=>io.observe(el));
+
+  /* tab bar: active section */
+  const tabs=$$('.tab[data-t]');
+  const setTab=t=>tabs.forEach(x=>x.classList.toggle('on',x.dataset.t===t));
+  const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setTab(e.target.dataset.tab)}),{rootMargin:'-45% 0px -50% 0px'});
+  $$('[data-tab]').forEach(s=>so.observe(s));
+  tabs.forEach(t=>t.addEventListener('click',e=>{
+    e.preventDefault(); buzz(); setTab(t.dataset.t);
+    const el=document.querySelector(t.getAttribute('href'));
+    if(t.dataset.t==='top') scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    else el.scrollIntoView({behavior:reduce?'auto':'smooth'});
+  }));
+
+  /* price: класс авто */
+  const price=$('#price');
+  $$('.kls button').forEach(b=>b.addEventListener('click',()=>{
+    price.dataset.k=b.dataset.k;
+    $$('.kls button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  }));
+
+  /* request sheet */
+  // те же 4 раздела, что в прайсе
+  const services=['Полировка','Химчистка','Кожа салона','Кузов и стёкла'];
+  const pick=$('#pick');
+  pick.innerHTML=services.map(s=>`<label><input type="radio" name="svc" value="${s}"><span>${s}</span></label>`).join('');
+  const sheet=$('#sheet'), scrim=$('#scrim'), form=$('#form');
+  let ctx=''; // откуда открыли форму, если это не одна из 4 услуг (например, пакет)
+  const open=svc=>{
+    ctx='';
+    if(svc){const r=pick.querySelector(`input[value="${svc}"]`); if(r) r.checked=true; else ctx=svc;}
+    sheet.classList.add('on'); scrim.classList.add('on'); sheet.setAttribute('aria-hidden','false'); document.body.classList.add('lock'); buzz();
+  };
+  const close=()=>{sheet.classList.remove('on'); scrim.classList.remove('on'); sheet.setAttribute('aria-hidden','true'); document.body.classList.remove('lock'); sheet.style.transform='';
+    if(form.classList.contains('sent')) setTimeout(()=>{form.classList.remove('sent');form.reset();setPhotos([])},450);};
+  $$('[data-sheet]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();open(b.dataset.sheet)}));
+  scrim.addEventListener('click',close);
+  form.querySelector('[data-close]').addEventListener('click',close);
+  addEventListener('keydown',e=>{if(e.key==='Escape'){close();closeLb()}});
+  // drag down to close
+  const grab=$('#grab'); let y0=null, dy=0;
+  grab.addEventListener('pointerdown',e=>{y0=e.clientY;dy=0;sheet.classList.add('dragging');grab.setPointerCapture(e.pointerId)});
+  grab.addEventListener('pointermove',e=>{if(y0===null)return;dy=Math.max(0,e.clientY-y0);sheet.style.transform=`translate(-50%,${dy}px)`});
+  const end=()=>{if(y0===null)return;y0=null;sheet.classList.remove('dragging');sheet.style.transform='';if(dy>90)close()};
+  grab.addEventListener('pointerup',end); grab.addEventListener('pointercancel',end);
+
+  /* phone mask */
+  const tel=$('#f-tel');
+  tel.addEventListener('input',()=>{let d=tel.value.replace(/\D/g,'');if(!d){tel.value='';return}if(d.startsWith('8'))d='7'+d.slice(1);if(!d.startsWith('7'))d='7'+d;d=d.slice(0,11);
+    const p=['+7'];if(d.length>1)p.push(' ('+d.slice(1,4));if(d.length>=4)p.push(') '+d.slice(4,7));if(d.length>=7)p.push('-'+d.slice(7,9));if(d.length>=9)p.push('-'+d.slice(9,11));tel.value=p.join('');});
+  /* фото к заявке: до 5 снимков, перед отправкой уменьшаем до 1600 px */
+  const MAX_PH=5, phIn=$('#f-photo'), phList=$('#ph-list'); let photos=[];
+  function setPhotos(list){
+    photos.forEach(p=>URL.revokeObjectURL(p.url));
+    photos=list.slice(0,MAX_PH).map(f=>({f,url:URL.createObjectURL(f)}));
+    phList.innerHTML=photos.map((p,i)=>`<button type="button" data-i="${i}" aria-label="Убрать фото ${i+1}"><img src="${p.url}" alt=""></button>`).join('');
+  }
+  phIn.addEventListener('change',()=>{setPhotos([...photos.map(p=>p.f),...[...phIn.files].filter(f=>f.type.startsWith('image/'))]);phIn.value=''});
+  phList.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;buzz();setPhotos(photos.map(p=>p.f).filter((_,i)=>i!==+b.dataset.i))});
+  const shrink=async f=>{
+    try{const bmp=await createImageBitmap(f,{imageOrientation:'from-image'});const k=Math.min(1,1600/Math.max(bmp.width,bmp.height));
+      const c=document.createElement('canvas');c.width=Math.round(bmp.width*k);c.height=Math.round(bmp.height*k);c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);
+      return await new Promise(r=>c.toBlob(r,'image/jpeg',.82));
+    }catch(_){return f.size<=8e6?f:null}
+  };
+  const err=$('#form-err'), sendBtn=form.querySelector('[type=submit]');
+  form.addEventListener('submit',async e=>{
+    e.preventDefault(); let ok=true; err.classList.remove('on');
+    [['f-name',v=>v.trim().length>1],['f-tel',v=>v.replace(/\D/g,'').length===11]].forEach(([id,t])=>{const el=$('#'+id),f=el.parentElement;f.classList.remove('err');void f.offsetWidth;const g=t(el.value);f.classList.toggle('err',!g);if(!g)ok=false;});
+    if(!ok){buzz();return}
+    // демо на GitHub Pages: PHP там не работает, заявку никуда не шлём
+    if(/\.github\.io$/.test(location.hostname)){form.classList.add('sent'); buzz(); return}
+    const fd=new FormData();
+    fd.append('name',$('#f-name').value); fd.append('phone',tel.value);
+    fd.append('service',form.querySelector('[name=svc]:checked')?.value||ctx);
+    fd.append('car',$('#f-car').value); fd.append('reply',form.querySelector('[name=m]:checked').value);
+    fd.append('website',$('#f-hp').value);
+    sendBtn.disabled=true; const label=sendBtn.firstChild.textContent; sendBtn.firstChild.textContent=photos.length?'Отправляем фото… ':'Отправляем… ';
+    try{
+      for(const [i,p] of photos.entries()){const b=await shrink(p.f); if(b) fd.append('photos[]',b,`photo${i+1}.jpg`)}
+      const r=await fetch('send.php',{method:'POST',body:fd});
+      if(!r.ok) throw new Error(r.status);
+      form.classList.add('sent'); buzz();
+    }catch(_){err.classList.add('on'); buzz()}
+    finally{sendBtn.disabled=false; sendBtn.firstChild.textContent=label}
+  });
+
+  /* before / after */
+  const cases=[
+    {l:'Крыло',k:'krylo',t:'Царапины на переднем крыле',m:'Реставрация ЛКП без перекраса · от\u00a07\u00a0000\u00a0₽'},
+    {l:'Скол',k:'skol',t:'Скол на кромке арки',m:'Реставрация ЛКП без перекраса · от\u00a07\u00a0000\u00a0₽'},
+    {l:'Арка',k:'arka',t:'Царапины на задней арке',m:'Реставрация ЛКП и полировка · от\u00a07\u00a0000\u00a0₽'},
+    {l:'Сиденье',k:'siden',t:'Кожаное сиденье',m:'Покраска и реставрация кожи · от\u00a06\u00a0000\u00a0₽'},
+    {l:'Порез кожи',k:'porez',t:'Порез на перфорированной коже',m:'Реставрация кожи без перешива · от\u00a06\u00a0000\u00a0₽'},
+    {l:'Подлокотник',k:'podl',t:'Потёртый подлокотник',m:'Покраска и реставрация кожи · от\u00a06\u00a0000\u00a0₽'},
+    {l:'Руль',k:'rul',t:'Рулевое колесо',m:'Реставрация кожи руля · от\u00a06\u00a0000\u00a0₽'},
+    {l:'Дверь',k:'dver',t:'Кожа дверной карты',m:'Покраска и реставрация кожи · от\u00a06\u00a0000\u00a0₽'}
+  ];
+  const W='img/works/';
+  const ba=$('#ba'), af=ba.querySelector('.af'), bfImg=ba.querySelector('.bf img'), chipsEl=$('#cases');
+  chipsEl.innerHTML=cases.map((c,i)=>`<button class="chip tap${i?'':' on'}" role="tab" data-i="${i}">${c.l}</button>`).join('');
+  const setCase=i=>{const c=cases[i];
+    af.src=W+c.k+'-a.jpg'; bfImg.src=W+c.k+'-b.jpg'; af.alt=c.t+', после'; bfImg.alt=c.t+', до';
+    $('#ba-t').textContent=c.t; $('#ba-m').textContent=c.m;
+    ba.classList.remove('swap'); void ba.offsetWidth; ba.classList.add('swap');
+    $$('#cases .chip').forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-selected',j===i)});
+  };
+  // заранее подгружаем остальные пары, чтобы переключение было мгновенным
+  addEventListener('load',()=>cases.forEach(c=>{new Image().src=W+c.k+'-a.jpg';new Image().src=W+c.k+'-b.jpg'}));
+  chipsEl.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;buzz();setCase(+b.dataset.i);hint();
+    chipsEl.scrollTo({left:b.offsetLeft-chipsEl.offsetLeft-(chipsEl.clientWidth-b.offsetWidth)/2,behavior:reduce?'auto':'smooth'})});
+  const setP=p=>{p=Math.max(0,Math.min(100,p));ba.style.setProperty('--p',p+'%');ba.setAttribute('aria-valuenow',Math.round(p))};
+  let drag=false,sx=0,sy=0,decided=false;
+  const pos=e=>{const r=ba.getBoundingClientRect();setP((e.clientX-r.left)/r.width*100)};
+  ba.addEventListener('pointerdown',e=>{drag=true;decided=e.pointerType==='mouse';sx=e.clientX;sy=e.clientY;if(decided){ba.classList.add('drag');ba.setPointerCapture(e.pointerId);pos(e)}});
+  ba.addEventListener('pointermove',e=>{if(!drag)return;
+    if(!decided){const dx=Math.abs(e.clientX-sx),dy=Math.abs(e.clientY-sy);if(dx<6&&dy<6)return;if(dy>dx){drag=false;return}decided=true;ba.classList.add('drag');ba.setPointerCapture(e.pointerId)}
+    pos(e)});
+  const stop=()=>{drag=false;ba.classList.remove('drag')};
+  ba.addEventListener('pointerup',e=>{if(drag&&!decided)pos(e);stop()}); ba.addEventListener('pointercancel',stop);
+  ba.addEventListener('keydown',e=>{const p=parseFloat(getComputedStyle(ba).getPropertyValue('--p'))||50;if(e.key==='ArrowLeft')setP(p-5);if(e.key==='ArrowRight')setP(p+5)});
+  let raf;
+  const hint=()=>{if(reduce)return;cancelAnimationFrame(raf);const t0=performance.now();
+    const step=t=>{const k=(t-t0)/1400;if(k>=1){setP(50);return}setP(50+Math.sin(k*Math.PI*2)*22*(1-k));raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
+  setCase(0);
+  new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){setTimeout(hint,400);o.disconnect()}}),{threshold:.6}).observe(ba);
+
+  /* горизонтальные ленты: затухание по краям, стрелка, подсказка при первом показе */
+  $$('.hs').forEach(h=>{const sc=h.firstElementChild;
+    const upd=()=>{const max=sc.scrollWidth-sc.clientWidth;h.classList.toggle('start',sc.scrollLeft<4);h.classList.toggle('end',sc.scrollLeft>=max-4);h.classList.toggle('mid',sc.scrollLeft>=4&&sc.scrollLeft<max-4)};
+    sc.addEventListener('scroll',upd,{passive:true}); addEventListener('resize',upd); addEventListener('load',upd); setTimeout(upd,0);
+    h.querySelector('.hs-btn').addEventListener('click',()=>{buzz();sc.scrollBy({left:sc.clientWidth*.7,behavior:reduce?'auto':'smooth'})});
+    new IntersectionObserver((es,o)=>es.forEach(e=>{if(!e.isIntersecting)return;o.disconnect();if(reduce)return;h.classList.add('seen');
+      if(sc.scrollLeft<4){sc.scrollTo({left:56,behavior:'smooth'});setTimeout(()=>sc.scrollTo({left:0,behavior:'smooth'}),650)}}),{threshold:.9}).observe(h);
+  });
+
+  /* gallery strip + lightbox */
+  const gal=[
+    ['process','Подготовка к реставрации','Разметка зон на капоте'],
+    ['him1','Химчистка с разбором','Снятие сидений и ковролина'],
+    ['him2','Химчистка с разбором','Салон до сборки'],
+    ['him3','Химчистка с разбором','Чистка пола и консоли'],
+    ['kapot','Полировка капота','Контроль под светом'],
+    ['perl','Сколы на перламутре','Локальный ремонт ЛКП'],
+    ['stoyka','Царапины у арки','Реставрация ЛКП']
+  ];
+  $('#strip').innerHTML=gal.map((g,i)=>`<button class="tap" data-i="${i}" aria-label="${g[1]}"><img src="${W+g[0]}-t.jpg" alt="${g[1]}" loading="lazy"><small>${g[1]}</small></button>`).join('');
+  const lb=$('#lb'), lbImg=lb.querySelector('img'), lbCap=lb.querySelector('.lb-cap'); let cur=0;
+  const show=i=>{cur=(i+gal.length)%gal.length;const g=gal[cur];lbImg.src=W+g[0]+'.jpg';lbCap.textContent=`${g[1]} · ${g[2]}`};
+  const closeLb=()=>{lb.classList.remove('on');document.body.classList.remove('lock')};
+  $('#strip').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show(+b.dataset.i);lb.classList.add('on');document.body.classList.add('lock')});
+  lb.querySelector('.x').addEventListener('click',closeLb);
+  lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+  let tx=null;
+  lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>50){buzz();show(cur+(d<0?1:-1))}});
+  addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+
+  /* hero hood polishing */
+  if(typeof createPolishEffect==='function'){
+    const hero=$('#top'), hint=$('.js-hood-hint'), hintT=$('.js-hood-hint-t');
+    const canHover=matchMedia('(hover: hover) and (pointer: fine)').matches;
+    hintT.textContent=canHover?'Наведите курсор на капот':'Проведите пальцем вбок по капоту';
+    let done=false;
+    createPolishEffect({
+      container:hero, gloss:$('.js-hood-gloss'), scratched:$('.js-hood-scratched'), pad:$('.js-hood-pad'),
+      autoplay:true,
+      onProgress:p=>{
+        if(!done&&p>=55){done=true;hint.classList.add('is-done');hintT.textContent='Без перекраса. Как с завода.';if(!canHover)buzz();}
+      }
+    });
+  }
+
+  /* faq */
+  $$('.qa button').forEach(btn=>btn.addEventListener('click',()=>{
+    const q=btn.parentElement, on=q.classList.contains('on');
+    $$('.qa').forEach(x=>{x.classList.remove('on');x.querySelector('button').setAttribute('aria-expanded','false')});
+    if(!on){q.classList.add('on');btn.setAttribute('aria-expanded','true')}
+  }));
+})();
+</script>
+<script>/* режим правок: ?edit — удалить перед запуском */if(/[?&]edit\b/.test(location.search)){var s=document.createElement('script');s.src='edit-map.js';document.body.append(s)}</script>
+</body>
+</html>
