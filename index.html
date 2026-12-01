@@ -610,6 +610,23 @@ h3{font-family:var(--f-head);font-weight:500;font-size:16px;line-height:1.25;let
  ]
 }
 </script>
+<script>
+/* Яндекс Метрика. Впишите номер счётчика вместо 0 — больше ничего менять не нужно.
+   На превью (github.io, localhost) счётчик не грузится, чтобы не портить статистику.
+   Цели (создать в Метрике как «JavaScript-событие»): lead, form_open, call, telegram, whatsapp, email */
+window.YM_ID=0;
+(function(){
+  if(!window.YM_ID||/\.github\.io$|^localhost$|^127\./.test(location.hostname))return;
+  (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+  ym(window.YM_ID,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+})();
+window.goal=function(g){try{if(window.YM_ID&&window.ym)ym(window.YM_ID,"reachGoal",g)}catch(_){}};
+document.addEventListener("click",function(e){
+  var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href*="t.me/"],a[href*="wa.me/"],a[href^="mailto:"],[data-sheet]');if(!a)return;
+  var h=a.getAttribute("href")||"";
+  goal(h.indexOf("tel:")===0?"call":h.indexOf("t.me/")>-1?"telegram":h.indexOf("wa.me/")>-1?"whatsapp":h.indexOf("mailto:")===0?"email":"form_open");
+},true);
+</script>
 </head>
 <body>
 
@@ -999,7 +1016,7 @@ h3{font-family:var(--f-head);font-weight:500;font-size:16px;line-height:1.25;let
       for(const [i,p] of photos.entries()){const b=await shrink(p.f); if(b) fd.append('photos[]',b,`photo${i+1}.jpg`)}
       const r=await fetch('send.php',{method:'POST',body:fd});
       if(!r.ok) throw new Error(r.status);
-      form.classList.add('sent'); buzz();
+      form.classList.add('sent'); buzz(); goal('lead');
     }catch(_){err.classList.add('on'); buzz()}
     finally{sendBtn.disabled=false; sendBtn.firstChild.textContent=label}
   });
@@ -1083,6 +1100,5 @@ h3{font-family:var(--f-head);font-weight:500;font-size:16px;line-height:1.25;let
   }));
 })();
 </script>
-<script>/* режим правок: ?edit — удалить перед запуском */if(/[?&]edit\b/.test(location.search)){var s=document.createElement('script');s.src='edit-map.js';document.body.append(s)}</script>
 </body>
 </html>
