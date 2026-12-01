@@ -188,6 +188,7 @@ h3{font-family:var(--f-head);font-weight:500;font-size:16px;line-height:1.25;let
 .hs.end .hs-btn{opacity:0;transform:scale(.6);pointer-events:none}
 @keyframes hsNudge{0%,100%{translate:0}50%{translate:4px}}
 .chips{gap:8px;margin-bottom:14px;scroll-snap-type:x proximity}
+.works .chips{margin:12px 0 2px}
 .chip{flex:none;height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(28,41,58,.18);font-size:14.5px;font-weight:600;scroll-snap-align:start;background:transparent}
 .chip.on{background:var(--navy);color:var(--grey);border-color:var(--navy)}
 .ba{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:var(--navy);touch-action:pan-y;user-select:none;-webkit-user-select:none;--p:50%;cursor:ew-resize}
@@ -502,7 +503,6 @@ h3{font-family:var(--f-head);font-weight:500;font-size:16px;line-height:1.25;let
 <!-- BEFORE / AFTER -->
 <section class="sec works" id="works" data-tab="works">
   <div class="sec-h rv"><span class="eyebrow">Портфолио</span><h2>До и после</h2><p class="muted">Потяните ползунок, чтобы сравнить</p></div>
-  <div class="hs start rv"><div class="chips" id="cases" role="tablist"></div><button class="hs-btn tap" type="button" aria-label="Листать работы"><svg><use href="#i-chev"/></svg></button></div>
   <div class="ba rv" id="ba" role="slider" aria-label="Сравнение до и после" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
     <img class="af" alt="">
     <div class="bf"><img alt=""></div>
@@ -510,6 +510,7 @@ h3{font-family:var(--f-head);font-weight:500;font-size:16px;line-height:1.25;let
     <div class="knob"><svg><use href="#i-lr"/></svg></div>
     <span class="lbl l">До</span><span class="lbl r">После</span>
   </div>
+  <div class="hs start rv"><div class="chips" id="cases" role="tablist"></div><button class="hs-btn tap" type="button" aria-label="Листать работы"><svg><use href="#i-chev"/></svg></button></div>
   <div class="ba-cap rv"><div><b id="ba-t"></b><span id="ba-m"></span></div><button class="btn btn-navy tap" data-sheet style="height:44px;padding:0 16px">Хочу так же</button></div>
   <div class="hs hs-strip start"><div class="strip" id="strip"></div><button class="hs-btn tap" type="button" aria-label="Листать фото"><svg><use href="#i-chev"/></svg></button></div>
   <p class="note">Публикуем машины только с согласия владельцев. Полные кейсы пришлём по запросу.</p>
