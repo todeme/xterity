@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+Disallow: /send.php
+Disallow: /config.php
+Disallow: /index.desktop-backup.html
+
+# AI search and assistants: allowed, so the studio can be cited in AI answers
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: YandexAdditional
+Allow: /
+
+Sitemap: https://xterity-studio.ru/sitemap.xml
